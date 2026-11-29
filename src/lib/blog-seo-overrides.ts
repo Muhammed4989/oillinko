@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "control-valve-positioner-rfq-signal-action-feedback-air-supply-hazardous-area-records": {
+    title: "Valve Positioner RFQ: Signal, Action, Air, Records",
+    description: "What to put in a control valve positioner RFQ: signal, single or double action, feedback, IEC 60534-6 mounting, air supply and area marking."
+  },
   "temperature-sensor-rtd-thermocouple-rfq-iec-60751-iec-60584-1-element-class-wiring-records": {
     title: "Temperature Sensor RFQ: RTD, Thermocouple, Class",
     description: "What to put in a temperature sensor RFQ: RTD or thermocouple, IEC 60751 / 60584-1 class, wiring, sheath, thermowell fit and calibration records."

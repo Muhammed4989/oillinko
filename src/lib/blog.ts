@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "control-valve-positioner-rfq-signal-action-feedback-air-supply-hazardous-area-records",
+  title: "Control Valve Positioner RFQs: Signal, Action, Feedback, Air Supply, Hazardous-Area Marking and Records",
+  short: "State the signal, single or double action, travel feedback, air supply, mounting interface and area approval before comparing positioner quotations.",
+  tagline: "\"4-20 mA, HART\" leaves action, mounting and area approval open.",
+  category: "valves-actuation",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-11-29",
+  dateModified: "2026-11-29",
+  dateLabel: "29 November 2026",
+  readTime: "6 min read",
+  description: "What to put in a control valve positioner RFQ: signal and protocol, single or double action, failure direction, IEC 60534-6 mounting, air supply, hazardous-area marking and records.",
+  keywords: "control valve positioner RFQ, positioner 4-20 mA HART, single acting double acting positioner, IEC 60534-6 NAMUR mounting, positioner air supply ISA 7.0.01, positioner hazardous area",
+  image: "/images/blog/heroes/control-valve-positioner-rfq-signal-action-feedback-air-supply-hazardous-area-records.webp",
+  imageAlt: "Diagram showing six parts of a control valve positioner RFQ: signal, action, feedback, air supply, mounting and records.",
+  related: ["valve-actuator-replacement-rfq-compatibility","pneumatic-actuator-air-demand-rfq-pressure-volume-time","control-valve-repair-rfq-scope-tests-reports"]
+},
+{
   slug: "temperature-sensor-rtd-thermocouple-rfq-iec-60751-iec-60584-1-element-class-wiring-records",
   title: "Temperature Sensor RFQs: RTD or Thermocouple, Tolerance Class, Wiring, Thermowell Fit and Records",
   short: "State the sensor type, tolerance class, element, wiring, sheath, thermowell fit and calibration evidence before comparing temperature sensor quotations.",
