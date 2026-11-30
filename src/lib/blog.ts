@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "pressure-switch-rfq-set-point-deadband-contacts-enclosure-area-records",
+  title: "Pressure Switch RFQs: Set Point, Deadband, Contact Rating, Enclosure, Hazardous-Area Marking and Records",
+  short: "State the set point and direction, deadband, contact rating at your load, range, enclosure and area approval before comparing pressure switch quotations.",
+  tagline: "\"10 bar, SPDT\" leaves deadband, contact rating and area approval open.",
+  category: "pressure-vessels-tanks",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-11-30",
+  dateModified: "2026-11-30",
+  dateLabel: "30 November 2026",
+  readTime: "6 min read",
+  description: "What to put in a pressure switch RFQ: set point and direction, deadband, repeatability, contact rating at AC or DC load, range, enclosure, hazardous-area marking and records.",
+  keywords: "pressure switch RFQ, pressure switch set point deadband, pressure switch contact rating AC DC, explosion proof pressure switch, pressure switch repeatability",
+  image: "/images/blog/heroes/pressure-switch-rfq-set-point-deadband-contacts-enclosure-area-records.webp",
+  imageAlt: "Diagram showing six parts of a pressure switch RFQ: set point, deadband, contacts, range, enclosure and records.",
+  related: ["pressure-transmitter-replacement-rfq-range-output-hart-hazardous-area","pressure-gauge-rfq-en-837-asme-b40-100-range-accuracy-case-connection-records","sil-rated-instruments-valves-rfq-safety-manual-certificate-proof-test-records"]
+},
+{
   slug: "control-valve-positioner-rfq-signal-action-feedback-air-supply-hazardous-area-records",
   title: "Control Valve Positioner RFQs: Signal, Action, Feedback, Air Supply, Hazardous-Area Marking and Records",
   short: "State the signal, single or double action, travel feedback, air supply, mounting interface and area approval before comparing positioner quotations.",

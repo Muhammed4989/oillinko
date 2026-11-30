@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "pressure-switch-rfq-set-point-deadband-contacts-enclosure-area-records": {
+    title: "Pressure Switch RFQ: Set Point, Deadband, Contacts",
+    description: "What to put in a pressure switch RFQ: set point, deadband, contact rating at your load, range, enclosure and hazardous-area marking."
+  },
   "control-valve-positioner-rfq-signal-action-feedback-air-supply-hazardous-area-records": {
     title: "Valve Positioner RFQ: Signal, Action, Air, Records",
     description: "What to put in a control valve positioner RFQ: signal, single or double action, feedback, IEC 60534-6 mounting, air supply and area marking."
