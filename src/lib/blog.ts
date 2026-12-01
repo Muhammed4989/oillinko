@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "ex-cable-gland-rfq-protection-type-armour-thread-ip-certificate-records",
+  title: "Ex Cable Gland RFQs: Protection Type, Armour, Thread, Ingress Protection, Certificates and Records",
+  short: "State the protection concept, cable and armour, entry thread, adaptor, IP rating and certificates before comparing Ex cable gland quotations.",
+  tagline: "\"M20 Ex gland\" leaves protection type, armour and certificate open.",
+  category: "pressure-vessels-tanks",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-12-01",
+  dateModified: "2026-12-01",
+  dateLabel: "1 December 2026",
+  readTime: "6 min read",
+  description: "What to put in an Ex cable gland RFQ: protection concept, cable and armour, diameter range, thread and adaptor, IP rating, temperature and certificates.",
+  keywords: "Ex cable gland RFQ, Ex d Ex e cable gland, armoured cable gland selection, cable gland adaptor certificate, ATEX IECEx cable gland",
+  image: "/images/blog/heroes/ex-cable-gland-rfq-protection-type-armour-thread-ip-certificate-records.webp",
+  imageAlt: "Diagram showing six parts of an Ex cable gland RFQ: protection type, cable, thread, entry, ingress and records.",
+  related: ["pressure-switch-rfq-set-point-deadband-contacts-enclosure-area-records","pressure-transmitter-replacement-rfq-range-output-hart-hazardous-area","npt-bspt-bspp-threaded-fitting-buyers-guide"]
+},
+{
   slug: "pressure-switch-rfq-set-point-deadband-contacts-enclosure-area-records",
   title: "Pressure Switch RFQs: Set Point, Deadband, Contact Rating, Enclosure, Hazardous-Area Marking and Records",
   short: "State the set point and direction, deadband, contact rating at your load, range, enclosure and area approval before comparing pressure switch quotations.",

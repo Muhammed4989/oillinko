@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "ex-cable-gland-rfq-protection-type-armour-thread-ip-certificate-records": {
+    title: "Ex Cable Gland RFQ: Protection, Armour, Thread",
+    description: "What to put in an Ex cable gland RFQ: protection concept, armour and cable range, thread and adaptor, IP rating and certificates."
+  },
   "pressure-switch-rfq-set-point-deadband-contacts-enclosure-area-records": {
     title: "Pressure Switch RFQ: Set Point, Deadband, Contacts",
     description: "What to put in a pressure switch RFQ: set point, deadband, contact rating at your load, range, enclosure and hazardous-area marking."
