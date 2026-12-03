@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "spectacle-blind-line-blank-rfq-asme-b16-48-class-facing-material-records": {
+    title: "Spectacle Blind RFQ: Class, Facing, Material",
+    description: "What to put in a spectacle blind or line blank RFQ: type, NPS, class, facing, material, thickness and records under ASME B16.48."
+  },
   "ex-cable-gland-rfq-protection-type-armour-thread-ip-certificate-records": {
     title: "Ex Cable Gland RFQ: Protection, Armour, Thread",
     description: "What to put in an Ex cable gland RFQ: protection concept, armour and cable range, thread and adaptor, IP rating and certificates."

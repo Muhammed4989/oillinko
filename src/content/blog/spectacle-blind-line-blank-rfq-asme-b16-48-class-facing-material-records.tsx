@@ -1,0 +1,42 @@
+import Link from "next/link";
+import Image from "@/components/SiteImage";
+import { CtaBand } from "@/components/ui";
+import { BlogPostHeader, JsonLd, Prose, RelatedPosts, articleJsonLd, breadcrumbJsonLd } from "@/components/BlogChrome";
+import { getPost, postUrl } from "@/lib/blog";
+
+const post = getPost("spectacle-blind-line-blank-rfq-asme-b16-48-class-facing-material-records")!;
+const p = "mt-4 text-sm leading-relaxed text-muted sm:text-base";
+const h = "mt-12 text-xl font-bold";
+const l = "text-accent underline underline-offset-4";
+
+export default function Article() {
+  return <>
+    <BlogPostHeader post={post}/>
+    <Prose post={post}>
+      <p className={p}>A spectacle blind or line blank RFQ should state the device type (spectacle blind, spade or ring spacer), the nominal pipe size, the flange pressure class, the facing of the mating flanges, the material grade, the duty and the records to be supplied. &quot;6 inch spectacle blind&quot; leaves the class, facing, thickness and material open, so quotations can describe plates that do not seat, do not fit the bolt circle or do not match the line. ASME B16.48 is the standard normally named for these parts.</p>
+      <p className={p}>This guide is for procurement, maintenance and piping teams. It is an enquiry checklist, not an isolation procedure. How a blank is used to isolate a line, and whether it is adequate, is for the site&apos;s permit-to-work and isolation rules.</p>
+      <figure className="mt-8">
+        <Image src={post.image} width={1200} height={675} sizes="(max-width: 768px) 100vw, 768px" className="h-auto w-full rounded-xl border border-line" alt="Diagram showing six parts of a spectacle blind RFQ: type, size and class, facing, material, duty and records."/>
+        <figcaption className="mt-3 text-sm text-muted">Six parts of a line blank enquiry that let bidders quote the same part.</figcaption>
+      </figure>
+      <h2 id="type" className={h}>Which device type should the RFQ name?</h2>
+      <p className={p}>A spectacle blind, also called a figure-8 blind, joins a solid disc and an open ring in one piece, so the line is either blanked or open depending on which end sits between the flanges. Where space makes turning a heavy spectacle difficult, a separate spade (paddle blind) and ring spacer are used instead; <a className={l} href="https://blog.projectmaterials.com/flanges/spectacle-blind-spade-ring-spacer" rel="noopener">Project Materials explains the difference</a>. Name the type for each line, and ask for a spade and spacer as a matched pair when that is what the site needs. Do not leave the choice to the supplier, because the handling weight and the swap method differ.</p>
+      <h2 id="standard" className={h}>What does ASME B16.48 cover?</h2>
+      <p className={p}>According to the <a className={l} href="https://webstore.ansi.org/standards/asme/asmeb16482020" rel="noopener">ANSI listing for ASME B16.48</a>, the standard covers pressure-temperature ratings, materials, dimensions, tolerances, marking and testing of operating line blanks from NPS 1/2 to NPS 24, for installation between ASME B16.5 flanges. The edition has changed over time and ANSI also lists a later edition, so state the edition your project specification requires. Larger sizes are outside this scope, and dimensions for them come from the manufacturer&apos;s drawing or another agreed standard. Our <Link className={l} href={postUrl(getPost("asme-b16-5-flange-pressure-classes")!)}>flange pressure class guide</Link> covers the matching flange side.</p>
+      <h2 id="size-class" className={h}>How should size, class and facing be stated?</h2>
+      <p className={p}>Give the NPS and the pressure class (150, 300, 600, 900, 1500 or 2500) of the flanges the blank will sit between, because thickness and outside diameter change with class. Dimension tables published by third parties, such as <a className={l} href="https://wermac.org/flanges/dimensions_spectacle-blind-flanges.html" rel="noopener">Wermac</a>, give different values for each class, and tables on different sites do not always agree, so ask the supplier to quote against the standard or a dimensioned drawing. State the facing of the mating flanges. Raised-face flanges take a flat blank that seats on the gasket; ring-joint flanges need male or female ring-joint blanks, and <a className={l} href="https://usaindustries.com/wp-content/uploads/2025/03/ASME-B16.48-ANSI-150-2500-Male-Female-RTJ-Specs-v.2.0.1.pdf" rel="noopener">manufacturer specification sheets for RTJ blanks</a> list them as separate items. For ring-joint work give the groove number and ring type.</p>
+      <h2 id="material" className={h}>What material and thickness information is needed?</h2>
+      <p className={p}>Name the material grade of the blank and match it to the line, for example carbon steel, stainless steel or a corrosion-resistant alloy, and say whether a corrosion allowance or a coating is required. Check the grade against the flange material and the fluid. Ask for the thickness the quotation is based on, and whether it is the standard value for the class or a project-specific value for a particular pressure and temperature. If the blank will also be used for a hydrotest, say so, because duty can change the thickness needed; see the <Link className={l} href={postUrl(getPost("hydrostatic-pressure-test-service-rfq-boundary-medium-gauges-records")!)}>hydrostatic test service guide</Link> for the test side of the enquiry.</p>
+      <h2 id="handling" className={h}>What about handles, gaskets and bolting?</h2>
+      <p className={p}>Say whether lifting lugs, handles or a pull ring are needed, and what marking should be visible once the blank is installed, for example size, class and heat number on the handle. Decide who supplies the gaskets and bolting. Many procedures use new gaskets each time a blank is changed, so list the gasket type, as in the <Link className={l} href={postUrl(getPost("spiral-wound-gasket-identification-rfq")!)}>spiral wound gasket guide</Link>, and the studs and nuts as in the <Link className={l} href={postUrl(getPost("stud-bolt-nut-rfq-astm-a193-a194-grade-coating-length-records")!)}>stud bolt RFQ guide</Link>. Longer studs may be needed to span the added plate thickness; ask the bidder to confirm the length against your flange data.</p>
+      <h2 id="records" className={h}>Which records should be requested?</h2>
+      <p className={p}>Ask for a material certificate for each blank, traceable to the heat number marked on it, and name the certificate type using the <Link className={l} href={postUrl(getPost("en-10204-material-certificates-explained")!)}>EN 10204 guide</Link>. Add dimensional inspection, visual inspection and any pressure test or non-destructive examination your specification requires, and ask for the marking to be described in the quotation. If the blanks are for a shutdown, state the delivery date and the packing and preservation needed.</p>
+      <h2 id="comparing" className={h}>How should you compare line blank quotations?</h2>
+      <p className={p}>Use one table with these columns: device type, NPS, class, facing, standard and edition, material grade, thickness, handle or lug, marking, certificates, gaskets and bolting included, delivery and validity. A lower price can mean a thinner plate, a different facing, a lower grade or missing certificates. Send clarifications to all bidders at once, as in the <Link className={l} href={postUrl(getPost("equipment-rfq-revision-control-bid-clarifications")!)}>RFQ revision control guide</Link>.</p>
+      <p className={p}>To send an enquiry, see the Oillinko <Link className={l} href="/oil-and-gas/equipment/flanges-fittings-bolting/weld-neck-slip-on-and-blind-flanges">weld neck, slip-on and blind flanges</Link> catalogue section, or start from the <Link className={l} href="/">Oillinko catalogue</Link>. Enquiries are reviewed and routed manually; suitability, availability, manufacturing origin, conformity and commercial terms are confirmed for each request. This guide does not show that Oillinko or any listed company supplies a particular blank, and it is not an isolation or design instruction. The dimensions on third-party pages vary, so confirm every value against the standard and the quoted drawing.</p>
+    </Prose>
+    <RelatedPosts post={post}/>
+    <JsonLd data={[articleJsonLd(post), breadcrumbJsonLd(post)]}/>
+    <CtaBand/>
+  </>;
+}

@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "spectacle-blind-line-blank-rfq-asme-b16-48-class-facing-material-records",
+  title: "Spectacle Blind and Line Blank RFQs: Type, ASME B16.48 Class, Facing, Material and Records",
+  short: "State device type, NPS, class, facing, material, duty and records before comparing spectacle blind and line blank quotations.",
+  tagline: "\"6 inch spectacle blind\" leaves class, facing and material open.",
+  category: "piping-flanges-fittings",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-12-03",
+  dateModified: "2026-12-03",
+  dateLabel: "3 December 2026",
+  readTime: "6 min read",
+  description: "What to put in a spectacle blind or line blank RFQ: device type, NPS, pressure class, facing, material, thickness, handling and records under ASME B16.48.",
+  keywords: "spectacle blind RFQ, line blank ASME B16.48, spade and ring spacer, figure 8 blind specification, RTJ line blank",
+  image: "/images/blog/heroes/spectacle-blind-line-blank-rfq-asme-b16-48-class-facing-material-records.webp",
+  imageAlt: "Diagram showing six parts of a spectacle blind RFQ: type, size and class, facing, material, duty and records.",
+  related: ["asme-b16-5-flange-pressure-classes","stud-bolt-nut-rfq-astm-a193-a194-grade-coating-length-records","spiral-wound-gasket-identification-rfq"]
+},
+{
   slug: "ex-cable-gland-rfq-protection-type-armour-thread-ip-certificate-records",
   title: "Ex Cable Gland RFQs: Protection Type, Armour, Thread, Ingress Protection, Certificates and Records",
   short: "State the protection concept, cable and armour, entry thread, adaptor, IP rating and certificates before comparing Ex cable gland quotations.",
