@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "instrument-valve-manifold-rfq-2-3-5-valve-iec-61518-connections-rating-records",
+  title: "Instrument Valve Manifold RFQs: 2, 3 and 5-Valve Arrangement, IEC 61518 Mounting, Connections, Rating and Records",
+  short: "State arrangement, mounting, connections, rating, materials and records before comparing instrument manifold quotations.",
+  tagline: "\"3-valve manifold, stainless\" leaves mounting, ends, seat and rating open.",
+  category: "valves-actuation",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-12-05",
+  dateModified: "2026-12-05",
+  dateLabel: "5 December 2026",
+  readTime: "7 min read",
+  description: "What to put in an instrument valve manifold RFQ: 2, 3 or 5-valve arrangement, direct or remote mounting, IEC 61518 interface, connections, rating, materials and test records.",
+  keywords: "instrument manifold RFQ, 3 valve manifold specification, 5 valve manifold differential pressure, IEC 61518 manifold, MSS SP-99 instrument valve, direct mount transmitter manifold",
+  image: "/images/blog/heroes/instrument-valve-manifold-rfq-2-3-5-valve-iec-61518-connections-rating-records.webp",
+  imageAlt: "Diagram showing six parts of an instrument valve manifold RFQ: arrangement, mounting, connections, rating, materials and records.",
+  related: ["pressure-transmitter-replacement-rfq-range-output-hart-hazardous-area","diaphragm-seal-pressure-instrument-rfq-complete-system","api-598-vs-iso-5208-valve-testing-buyers-guide"]
+},
+{
   slug: "spectacle-blind-line-blank-rfq-asme-b16-48-class-facing-material-records",
   title: "Spectacle Blind and Line Blank RFQs: Type, ASME B16.48 Class, Facing, Material and Records",
   short: "State device type, NPS, class, facing, material, duty and records before comparing spectacle blind and line blank quotations.",

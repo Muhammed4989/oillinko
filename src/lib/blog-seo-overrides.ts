@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "instrument-valve-manifold-rfq-2-3-5-valve-iec-61518-connections-rating-records": {
+    title: "Instrument Manifold RFQ: 2, 3, 5-Valve, Mounting",
+    description: "What to put in an instrument valve manifold RFQ: arrangement, direct or remote mounting, IEC 61518, connections, rating, materials and records."
+  },
   "spectacle-blind-line-blank-rfq-asme-b16-48-class-facing-material-records": {
     title: "Spectacle Blind RFQ: Class, Facing, Material",
     description: "What to put in a spectacle blind or line blank RFQ: type, NPS, class, facing, material, thickness and records under ASME B16.48."
