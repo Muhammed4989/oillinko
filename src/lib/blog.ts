@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "butterfly-valve-rfq-api-609-category-offset-body-style-seat-records",
+  title: "Butterfly Valve RFQs: API 609 Category, Concentric or Offset Design, Body Style, Seat Rating and Records",
+  short: "State standard, category, disc design, body style, rating, seat, operator and records before comparing butterfly valve quotations.",
+  tagline: "\"DN 200 butterfly valve, PN 16\" leaves design, seat and body style open.",
+  category: "valves-actuation",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-12-06",
+  dateModified: "2026-12-06",
+  dateLabel: "6 December 2026",
+  readTime: "7 min read",
+  description: "What to put in a butterfly valve RFQ: API 609 Category A or B, concentric, double or triple offset design, wafer, lug or double flanged body, seat rating, shutoff, operator and test records.",
+  keywords: "butterfly valve RFQ, API 609 Category A vs B, triple offset butterfly valve specification, lug vs wafer butterfly valve, EN 593 butterfly valve, butterfly valve seat rating",
+  image: "/images/blog/heroes/butterfly-valve-rfq-api-609-category-offset-body-style-seat-records.webp",
+  imageAlt: "Diagram showing six parts of a butterfly valve RFQ: standard and category, disc design, body style, rating, seat and materials, and tests and records.",
+  related: ["check-valve-face-to-face-dimensions-rfq","asme-b16-34-valve-pressure-class-material-group-rfq-guide","api-598-vs-iso-5208-valve-testing-buyers-guide"]
+},
+{
   slug: "instrument-valve-manifold-rfq-2-3-5-valve-iec-61518-connections-rating-records",
   title: "Instrument Valve Manifold RFQs: 2, 3 and 5-Valve Arrangement, IEC 61518 Mounting, Connections, Rating and Records",
   short: "State arrangement, mounting, connections, rating, materials and records before comparing instrument manifold quotations.",

@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "butterfly-valve-rfq-api-609-category-offset-body-style-seat-records": {
+    title: "Butterfly Valve RFQ: API 609 Category, Offset, Seat",
+    description: "What to put in a butterfly valve RFQ: API 609 Category A or B, concentric or offset disc, wafer, lug or flanged body, seat rating, shutoff and records."
+  },
   "instrument-valve-manifold-rfq-2-3-5-valve-iec-61518-connections-rating-records": {
     title: "Instrument Manifold RFQ: 2, 3, 5-Valve, Mounting",
     description: "What to put in an instrument valve manifold RFQ: arrangement, direct or remote mounting, IEC 61518, connections, rating, materials and records."
