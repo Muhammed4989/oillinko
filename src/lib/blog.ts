@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "spring-hanger-rfq-variable-constant-support-hot-cold-load-travel-records",
+  title: "Spring Hanger RFQs: Variable or Constant Support, Hot and Cold Load, Travel, Load Variation and Records",
+  short: "State type, configuration, loads, travel, variation limit, attachments and records before comparing spring hanger quotations.",
+  tagline: "\"Spring hanger, 1,200 kg\" leaves type, travel and setting open.",
+  category: "piping-flanges-fittings",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-12-07",
+  dateModified: "2026-12-07",
+  dateLabel: "7 December 2026",
+  readTime: "7 min read",
+  description: "What to put in a spring hanger RFQ: MSS SP-58, variable spring or constant support, configuration, hot and cold load, travel, load variation, hydrotest stops, attachments, nameplate and records.",
+  keywords: "spring hanger RFQ, variable spring hanger specification, constant support hanger, spring hanger hot and cold load, spring hanger load variation, MSS SP-58 pipe hangers",
+  image: "/images/blog/heroes/spring-hanger-rfq-variable-constant-support-hot-cold-load-travel-records.webp",
+  imageAlt: "Diagram showing six parts of a spring hanger RFQ: standard and type, configuration, loads, travel and variation, attachments and finish, and nameplate and records.",
+  related: ["bulk-piping-material-rfq-mto-piping-class-allowances-equivalent-offers","hydrostatic-pressure-test-service-rfq-boundary-medium-gauges-records","inspection-test-plans-hold-vs-witness-points"]
+},
+{
   slug: "butterfly-valve-rfq-api-609-category-offset-body-style-seat-records",
   title: "Butterfly Valve RFQs: API 609 Category, Concentric or Offset Design, Body Style, Seat Rating and Records",
   short: "State standard, category, disc design, body style, rating, seat, operator and records before comparing butterfly valve quotations.",

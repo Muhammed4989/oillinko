@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "spring-hanger-rfq-variable-constant-support-hot-cold-load-travel-records": {
+    title: "Spring Hanger RFQ: Type, Loads, Travel, Variation",
+    description: "What to put in a spring hanger RFQ: variable or constant support, configuration, hot and cold load, travel, load variation, test stops and records."
+  },
   "butterfly-valve-rfq-api-609-category-offset-body-style-seat-records": {
     title: "Butterfly Valve RFQ: API 609 Category, Offset, Seat",
     description: "What to put in a butterfly valve RFQ: API 609 Category A or B, concentric or offset disc, wafer, lug or flanged body, seat rating, shutoff and records."
