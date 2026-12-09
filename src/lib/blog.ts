@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "gate-valve-rfq-api-600-api-602-size-class-wedge-trim-ends-records",
+  title: "Gate Valve RFQs: API 600 or API 602, Size and Class, Wedge Type, Trim, Ends and Records",
+  short: "State standard, size, class, material, wedge, trim, ends, bonnet, operator and records before comparing gate valve quotations.",
+  tagline: "\"6 inch gate valve, Class 300\" leaves trim, wedge and testing open.",
+  category: "valves-actuation",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-12-09",
+  dateModified: "2026-12-09",
+  dateLabel: "9 December 2026",
+  readTime: "7 min read",
+  description: "What to put in a gate valve RFQ: API 600 or API 602 and edition, size and class, body material, solid or flexible wedge, trim number, ends and facing, bonnet, operator, emission and pressure tests, and records.",
+  keywords: "gate valve RFQ, API 600 gate valve specification, API 602 compact gate valve, gate valve trim number, flexible wedge gate valve, gate valve testing API 598",
+  image: "/images/blog/heroes/gate-valve-rfq-api-600-api-602-size-class-wedge-trim-ends-records.webp",
+  imageAlt: "Diagram showing six parts of a gate valve RFQ: standard and edition, size and class, wedge and trim, ends and bonnet, operator, and tests and records.",
+  related: ["asme-b16-34-valve-pressure-class-material-group-rfq-guide","api-598-vs-iso-5208-valve-testing-buyers-guide","iso-15848-fugitive-emissions-valve-type-vs-production-tests"]
+},
+{
   slug: "spring-hanger-rfq-variable-constant-support-hot-cold-load-travel-records",
   title: "Spring Hanger RFQs: Variable or Constant Support, Hot and Cold Load, Travel, Load Variation and Records",
   short: "State type, configuration, loads, travel, variation limit, attachments and records before comparing spring hanger quotations.",

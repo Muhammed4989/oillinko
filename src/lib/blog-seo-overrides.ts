@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "gate-valve-rfq-api-600-api-602-size-class-wedge-trim-ends-records": {
+    title: "Gate Valve RFQ: API 600/602, Class, Wedge, Trim",
+    description: "What to put in a gate valve RFQ: API 600 or API 602, size and class, body material, wedge type, trim number, ends, bonnet, operator, tests and records."
+  },
   "spring-hanger-rfq-variable-constant-support-hot-cold-load-travel-records": {
     title: "Spring Hanger RFQ: Type, Loads, Travel, Variation",
     description: "What to put in a spring hanger RFQ: variable or constant support, configuration, hot and cold load, travel, load variation, test stops and records."
