@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "ball-valve-rfq-api-608-iso-17292-floating-trunnion-bore-seats-fire-safe-records",
+  title: "Ball Valve RFQs: API 608 or ISO 17292, Floating or Trunnion, Bore, Seats, Fire-Safe Design, Ends and Records",
+  short: "State standard, size, class, bore, ball design, seats, ends, fire test, operator and records before comparing ball valve quotations.",
+  tagline: "\"2 inch ball valve, Class 300\" leaves bore, seats and fire testing open.",
+  category: "valves-actuation",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-12-10",
+  dateModified: "2026-12-10",
+  dateLabel: "10 December 2026",
+  readTime: "7 min read",
+  description: "What to put in a ball valve RFQ: API 608 or ISO 17292 and edition, size, class and bore, floating or trunnion ball, seat material and rating, ends and face-to-face, fire type test, operator, emission and pressure tests, and records.",
+  keywords: "ball valve RFQ, API 608 ball valve specification, ISO 17292 ball valve, floating vs trunnion ball valve, fire safe ball valve API 607, ball valve seat rating",
+  image: "/images/blog/heroes/ball-valve-rfq-api-608-iso-17292-floating-trunnion-bore-seats-fire-safe-records.webp",
+  imageAlt: "Diagram showing six parts of a ball valve RFQ: standard and edition, size class and bore, ball and seats, ends and fire safety, operator, and tests and records.",
+  related: ["gate-valve-rfq-api-600-api-602-size-class-wedge-trim-ends-records","api-6d-iso-14313-pipeline-valve-rfq-type-bore-qsl-actuation-records","api-598-vs-iso-5208-valve-testing-buyers-guide"]
+},
+{
   slug: "gate-valve-rfq-api-600-api-602-size-class-wedge-trim-ends-records",
   title: "Gate Valve RFQs: API 600 or API 602, Size and Class, Wedge Type, Trim, Ends and Records",
   short: "State standard, size, class, material, wedge, trim, ends, bonnet, operator and records before comparing gate valve quotations.",
