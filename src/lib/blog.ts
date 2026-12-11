@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "globe-valve-rfq-api-623-iso-15761-size-class-pattern-disc-trim-flow-direction-records",
+  title: "Globe Valve RFQs: API 623 or API 602 / ISO 15761, Size and Class, Pattern, Disc, Trim, Flow Direction and Records",
+  short: "State standard, size, class, pattern, disc, trim, bonnet, ends, flow direction, operator and records before comparing globe valve quotations.",
+  tagline: "\"4 inch globe valve, Class 300\" leaves pattern, disc, trim and tests open.",
+  category: "valves-actuation",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-12-11",
+  dateModified: "2026-12-11",
+  dateLabel: "11 December 2026",
+  readTime: "7 min read",
+  description: "What to put in a globe valve RFQ: manual or control valve, API 623 or API 602 / ISO 15761 and edition, size and class, T, Y or angle pattern, disc type and trim, bonnet, ends and face-to-face, flow direction, operator, tests and records.",
+  keywords: "globe valve RFQ, API 623 globe valve specification, API 602 globe valve, ISO 15761 globe valve, Y-pattern globe valve, globe valve disc type, globe valve flow direction",
+  image: "/images/blog/heroes/globe-valve-rfq-api-623-iso-15761-size-class-pattern-disc-trim-flow-direction-records.webp",
+  imageAlt: "Diagram showing six parts of a globe valve RFQ: standard and edition, size class and pattern, disc and trim, bonnet and ends, operator and flow direction, and tests and records.",
+  related: ["gate-valve-rfq-api-600-api-602-size-class-wedge-trim-ends-records","ball-valve-rfq-api-608-iso-17292-floating-trunnion-bore-seats-fire-safe-records","asme-b16-34-valve-pressure-class-material-group-rfq-guide"]
+},
+{
   slug: "ball-valve-rfq-api-608-iso-17292-floating-trunnion-bore-seats-fire-safe-records",
   title: "Ball Valve RFQs: API 608 or ISO 17292, Floating or Trunnion, Bore, Seats, Fire-Safe Design, Ends and Records",
   short: "State standard, size, class, bore, ball design, seats, ends, fire test, operator and records before comparing ball valve quotations.",

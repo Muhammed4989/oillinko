@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "globe-valve-rfq-api-623-iso-15761-size-class-pattern-disc-trim-flow-direction-records": {
+    title: "Globe Valve RFQ: API 623/602, Pattern, Disc, Trim",
+    description: "What to put in a globe valve RFQ: API 623 or API 602 / ISO 15761, size and class, T, Y or angle pattern, disc and trim, ends, flow direction and records."
+  },
   "ball-valve-rfq-api-608-iso-17292-floating-trunnion-bore-seats-fire-safe-records": {
     title: "Ball Valve RFQ: API 608/ISO 17292, Bore, Seats",
     description: "What to put in a ball valve RFQ: API 608 or ISO 17292, size, class and bore, floating or trunnion ball, seats, ends, fire test, operator and records."
