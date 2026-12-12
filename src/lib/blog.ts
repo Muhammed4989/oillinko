@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "plug-valve-rfq-api-599-lubricated-sleeved-lined-pattern-port-sealant-records",
+  title: "Plug Valve RFQs: API 599 or API 6D, Lubricated, Sleeved or Lined, Pattern, Port, Materials, Fire Test and Records",
+  short: "State standard, plug valve type, size, class, pattern, port, materials, sealant or sleeve, ends, operator, fire test and records before comparing plug valve quotations.",
+  tagline: "\"6 inch plug valve, Class 150\" leaves type, pattern, port and seat material open.",
+  category: "valves-actuation",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-12-12",
+  dateModified: "2026-12-12",
+  dateLabel: "12 December 2026",
+  readTime: "7 min read",
+  description: "What to put in a plug valve RFQ: API 599 or API 6D / ISO 14313 and edition, lubricated, sleeved or lined type, size and class, short, regular or venturi pattern, port, materials and sealant, ends, operator torque, fire test, tests and records.",
+  keywords: "plug valve RFQ, API 599 plug valve specification, lubricated plug valve, sleeved plug valve, lined plug valve, plug valve pattern, plug valve fire test",
+  image: "/images/blog/heroes/plug-valve-rfq-api-599-lubricated-sleeved-lined-pattern-port-sealant-records.webp",
+  imageAlt: "Diagram showing six parts of a plug valve RFQ: standard and edition, plug type, size class and pattern, materials and seal, ends and operator, and tests and records.",
+  related: ["ball-valve-rfq-api-608-iso-17292-floating-trunnion-bore-seats-fire-safe-records","api-6d-iso-14313-pipeline-valve-rfq-type-bore-qsl-actuation-records","asme-b16-34-valve-pressure-class-material-group-rfq-guide"]
+},
+{
   slug: "globe-valve-rfq-api-623-iso-15761-size-class-pattern-disc-trim-flow-direction-records",
   title: "Globe Valve RFQs: API 623 or API 602 / ISO 15761, Size and Class, Pattern, Disc, Trim, Flow Direction and Records",
   short: "State standard, size, class, pattern, disc, trim, bonnet, ends, flow direction, operator and records before comparing globe valve quotations.",

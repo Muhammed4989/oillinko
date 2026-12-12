@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "plug-valve-rfq-api-599-lubricated-sleeved-lined-pattern-port-sealant-records": {
+    title: "Plug Valve RFQ: API 599, Lubricated or Sleeved, Pattern",
+    description: "What to put in a plug valve RFQ: API 599 or API 6D, lubricated, sleeved or lined type, class and pattern, sealant, operator torque, fire test and records."
+  },
   "globe-valve-rfq-api-623-iso-15761-size-class-pattern-disc-trim-flow-direction-records": {
     title: "Globe Valve RFQ: API 623/602, Pattern, Disc, Trim",
     description: "What to put in a globe valve RFQ: API 623 or API 602 / ISO 15761, size and class, T, Y or angle pattern, disc and trim, ends, flow direction and records."
