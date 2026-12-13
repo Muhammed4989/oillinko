@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "sheet-gasket-rfq-asme-b16-21-en-1514-1-material-thickness-type-records",
+  title: "Sheet Gasket RFQs: ASME B16.21 or EN 1514-1, Flange and Facing, Type, Material Grade, Thickness, Insert and Records",
+  short: "State standard, flange and facing, ring or full-face type, material grade, thickness, insert, service conditions and records before comparing sheet gasket quotations.",
+  tagline: "\"Gasket, 4 inch, Class 150, non-asbestos\" leaves material, thickness and type open.",
+  category: "gaskets-sealing",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-12-13",
+  dateModified: "2026-12-13",
+  dateLabel: "13 December 2026",
+  readTime: "7 min read",
+  description: "What to put in a non-metallic flat gasket RFQ: ASME B16.21 or EN 1514-1 and edition, flange size, class or PN and facing, ring or full-face type, compressed fibre, graphite, PTFE or rubber grade, thickness, insert, EN 13555 data, marking and records.",
+  keywords: "sheet gasket RFQ, ASME B16.21 gasket, EN 1514-1 gasket, non-metallic flat gasket specification, graphite gasket, PTFE gasket, full face gasket",
+  image: "/images/blog/heroes/sheet-gasket-rfq-asme-b16-21-en-1514-1-material-thickness-type-records.webp",
+  imageAlt: "Diagram showing six parts of a sheet gasket RFQ: standard and edition, flange and facing, gasket type, material and grade, thickness and insert, and marking and records.",
+  related: ["spiral-wound-gasket-identification-rfq","rtj-gasket-rfq-ring-number-profile-material-hardness","asme-b16-5-flange-pressure-classes"]
+},
+{
   slug: "plug-valve-rfq-api-599-lubricated-sleeved-lined-pattern-port-sealant-records",
   title: "Plug Valve RFQs: API 599 or API 6D, Lubricated, Sleeved or Lined, Pattern, Port, Materials, Fire Test and Records",
   short: "State standard, plug valve type, size, class, pattern, port, materials, sealant or sleeve, ends, operator, fire test and records before comparing plug valve quotations.",

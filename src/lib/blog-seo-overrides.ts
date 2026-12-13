@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "sheet-gasket-rfq-asme-b16-21-en-1514-1-material-thickness-type-records": {
+    title: "Sheet Gasket RFQ: ASME B16.21, EN 1514-1, Material",
+    description: "What to put in a sheet gasket RFQ: ASME B16.21 or EN 1514-1, flange and facing, ring or full-face type, material grade, thickness, insert and records."
+  },
   "plug-valve-rfq-api-599-lubricated-sleeved-lined-pattern-port-sealant-records": {
     title: "Plug Valve RFQ: API 599, Lubricated or Sleeved, Pattern",
     description: "What to put in a plug valve RFQ: API 599 or API 6D, lubricated, sleeved or lined type, class and pattern, sealant, operator torque, fire test and records."
