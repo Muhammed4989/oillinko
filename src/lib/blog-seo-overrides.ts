@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "production-choke-rfq-api-6a-positive-adjustable-orifice-trim-ratings-records": {
+    title: "Production Choke RFQ: API 6A, Positive or Adjustable",
+    description: "What to put in a production choke RFQ: API 6A edition, positive or adjustable type, size and orifice, trim, ratings, end connections, actuator and records."
+  },
   "sheet-gasket-rfq-asme-b16-21-en-1514-1-material-thickness-type-records": {
     title: "Sheet Gasket RFQ: ASME B16.21, EN 1514-1, Material",
     description: "What to put in a sheet gasket RFQ: ASME B16.21 or EN 1514-1, flange and facing, ring or full-face type, material grade, thickness, insert and records."

@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "production-choke-rfq-api-6a-positive-adjustable-orifice-trim-ratings-records",
+  title: "Production Choke RFQs: API 6A Edition, Positive or Adjustable, Size and Orifice, Trim, Ratings, Ends and Records",
+  short: "State specification and edition, choke type, nominal size and maximum orifice, trim, ratings, ends, operator, flow cases and records before comparing choke quotations.",
+  tagline: "\"Choke, 2 inch, 5,000 psi\" leaves type, orifice, trim and ratings open.",
+  category: "wellhead-production-equipment",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-12-14",
+  dateModified: "2026-12-14",
+  dateLabel: "14 December 2026",
+  readTime: "7 min read",
+  description: "What to put in a production choke RFQ: API 6A edition and ISO 10423, positive or adjustable type, nominal size and maximum orifice, trim and trim material, flow cases, end connections, pressure, temperature and material class, PSL, PR, actuator and records.",
+  keywords: "production choke RFQ, API 6A choke, adjustable choke, positive choke, choke bean size, wellhead choke specification, tungsten carbide choke trim",
+  image: "/images/blog/heroes/production-choke-rfq-api-6a-positive-adjustable-orifice-trim-ratings-records.webp",
+  imageAlt: "Diagram showing six parts of a production choke RFQ: specification and edition, positive or adjustable type, size and orifice, trim and materials, ends and ratings, and operator and records.",
+  related: ["api-6a-psl-pr-levels-wellhead-equipment-buyers-guide","wellhead-and-christmas-tree-equipment-explained","rtj-gasket-rfq-ring-number-profile-material-hardness"]
+},
+{
   slug: "sheet-gasket-rfq-asme-b16-21-en-1514-1-material-thickness-type-records",
   title: "Sheet Gasket RFQs: ASME B16.21 or EN 1514-1, Flange and Facing, Type, Material Grade, Thickness, Insert and Records",
   short: "State standard, flange and facing, ring or full-face type, material grade, thickness, insert, service conditions and records before comparing sheet gasket quotations.",
