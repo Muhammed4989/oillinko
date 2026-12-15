@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "pipe-repair-clamp-rfq-asme-pcc-2-leak-reinforcement-pipe-data-seal-records": {
+    title: "Pipe Repair Clamp RFQ: ASME PCC-2, Leak or Reinforce",
+    description: "What to put in a pipe repair clamp RFQ: ASME PCC-2 basis, leak sealing or reinforcement, measured pipe and defect data, design loads, seal and records."
+  },
   "production-choke-rfq-api-6a-positive-adjustable-orifice-trim-ratings-records": {
     title: "Production Choke RFQ: API 6A, Positive or Adjustable",
     description: "What to put in a production choke RFQ: API 6A edition, positive or adjustable type, size and orifice, trim, ratings, end connections, actuator and records."

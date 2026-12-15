@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "pipe-repair-clamp-rfq-asme-pcc-2-leak-reinforcement-pipe-data-seal-records",
+  title: "Pipe Repair Clamp RFQs: ASME PCC-2 Basis, Leak Sealing or Reinforcement, Pipe and Defect Data, Design Conditions, Seal and Records",
+  short: "State repair basis and edition, clamp purpose and duration, measured pipe and defect data, design conditions and loads, seal and sealant, materials and records before comparing clamp quotations.",
+  tagline: "\"Repair clamp, 8 inch, 40 bar\" leaves purpose, length, seal and design basis open.",
+  category: "pipeline-intervention",
+  mainCategory: "oil-and-gas-services",
+  date: "2026-12-15",
+  dateModified: "2026-12-15",
+  dateLabel: "15 December 2026",
+  readTime: "7 min read",
+  description: "What to put in a pipe repair clamp RFQ: ASME PCC-2 edition and mechanical clamp repair basis, leak sealing or reinforcement, temporary or long-term duty, measured outside diameter, wall and defect data, design pressure, temperature, fluid and loads, axial restraint, seal and sealant injection, bolting, materials, tests and records.",
+  keywords: "pipe repair clamp RFQ, ASME PCC-2 mechanical clamp repair, leak repair clamp, pipeline repair clamp specification, reinforcing clamp, sealant injection clamp",
+  image: "/images/blog/heroes/pipe-repair-clamp-rfq-asme-pcc-2-leak-reinforcement-pipe-data-seal-records.webp",
+  imageAlt: "Diagram showing six parts of a pipe repair clamp RFQ: repair basis, purpose and duration, pipe and defect data, design conditions, seal and sealant, and materials and records.",
+  related: ["hot-tapping-and-line-stopping","pig-launcher-receiver-rfq-pipeline-data-closure-interlock-records","ultrasonic-thickness-measurement-reports-rfq-guide"]
+},
+{
   slug: "production-choke-rfq-api-6a-positive-adjustable-orifice-trim-ratings-records",
   title: "Production Choke RFQs: API 6A Edition, Positive or Adjustable, Size and Orifice, Trim, Ratings, Ends and Records",
   short: "State specification and edition, choke type, nominal size and maximum orifice, trim, ratings, ends, operator, flow cases and records before comparing choke quotations.",
