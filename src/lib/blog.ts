@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "flame-arrester-rfq-deflagration-detonation-end-of-line-in-line-mesg-records",
+  title: "Flame Arrester RFQs: End-of-Line or In-Line, Deflagration or Detonation, Gas and MESG, Operating Limits, Pressure Drop and Records",
+  short: "State location and flame event, standard and edition, gases and MESG, maximum operating pressure and temperature, flow and pressure drop, burning duty, materials and test records before comparing arrester quotations.",
+  tagline: "\"Flame arrester, 6 inch, for tank vent\" leaves flame event, gas, pressure and test evidence open.",
+  category: "pressure-vessels-tanks",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-12-16",
+  dateModified: "2026-12-16",
+  dateLabel: "16 December 2026",
+  readTime: "8 min read",
+  description: "What to put in a flame arrester RFQ: end-of-line or in-line position, deflagration or detonation duty, ISO/IEC 80079-49:2024 in place of ISO 16852, gases and MESG, maximum operating pressure and temperature, flow and pressure drop, stabilised burning, materials, marking and type-test records.",
+  keywords: "flame arrester RFQ, detonation arrester specification, deflagration vs detonation arrester, ISO/IEC 80079-49, ISO 16852 replacement, MESG flame arrester, end-of-line flame arrester, in-line flame arrester",
+  image: "/images/blog/heroes/flame-arrester-rfq-deflagration-detonation-end-of-line-in-line-mesg-records.webp",
+  imageAlt: "Diagram showing six parts of a flame arrester RFQ: location and flame type, gas and gap data, operating limits, flow and pressure drop, burning duty, and construction and records.",
+  related: ["tank-breather-valve-pressure-vacuum-vent-rfq-api-2000-iso-28300-set-pressure-flow-records","api-650-storage-tank-rfq-data-sheet-design-basis-foundation-records","fixed-gas-detector-rfq-gas-technology-iec-60079-29-calibration-records"]
+},
+{
   slug: "pipe-repair-clamp-rfq-asme-pcc-2-leak-reinforcement-pipe-data-seal-records",
   title: "Pipe Repair Clamp RFQs: ASME PCC-2 Basis, Leak Sealing or Reinforcement, Pipe and Defect Data, Design Conditions, Seal and Records",
   short: "State repair basis and edition, clamp purpose and duration, measured pipe and defect data, design conditions and loads, seal and sealant, materials and records before comparing clamp quotations.",

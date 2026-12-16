@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "flame-arrester-rfq-deflagration-detonation-end-of-line-in-line-mesg-records": {
+    title: "Flame Arrester RFQ: Deflagration or Detonation, MESG",
+    description: "What to put in a flame arrester RFQ: end-of-line or in-line, deflagration or detonation, gas and MESG, ISO/IEC 80079-49, pressure drop and test records."
+  },
   "pipe-repair-clamp-rfq-asme-pcc-2-leak-reinforcement-pipe-data-seal-records": {
     title: "Pipe Repair Clamp RFQ: ASME PCC-2, Leak or Reinforce",
     description: "What to put in a pipe repair clamp RFQ: ASME PCC-2 basis, leak sealing or reinforcement, measured pipe and defect data, design loads, seal and records."
