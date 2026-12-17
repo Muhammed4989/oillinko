@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "loading-arm-rfq-marine-truck-rail-envelope-coupler-emergency-release-records": {
+    title: "Loading Arm RFQ: Envelope, Coupler, Emergency Release",
+    description: "What to put in a loading arm RFQ: marine, truck or rail duty, product data, working envelope, coupler, emergency release, bonding, tests and records."
+  },
   "flame-arrester-rfq-deflagration-detonation-end-of-line-in-line-mesg-records": {
     title: "Flame Arrester RFQ: Deflagration or Detonation, MESG",
     description: "What to put in a flame arrester RFQ: end-of-line or in-line, deflagration or detonation, gas and MESG, ISO/IEC 80079-49, pressure drop and test records."

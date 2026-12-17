@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "loading-arm-rfq-marine-truck-rail-envelope-coupler-emergency-release-records",
+  title: "Loading Arm RFQs: Marine, Truck or Rail, Product Data, Working Envelope, Couplers, Emergency Release, Bonding and Records",
+  short: "State marine, truck or rail duty, product and flow data, the working envelope, coupler, shutdown and release functions, bonding or insulation, and test records before comparing loading arm quotations.",
+  tagline: "\"Loading arm, 8 inch, carbon steel\" leaves the working envelope and safety functions open.",
+  category: "piping-flanges-fittings",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-12-17",
+  dateModified: "2026-12-17",
+  dateLabel: "17 December 2026",
+  readTime: "8 min read",
+  description: "What to put in a loading arm RFQ: marine, truck or rail duty, OCIMF, ISO 16904 and API RP 1004 documents, product and flow data, working envelope and manifold loads, couplers, shutdown and emergency release, bonding or insulation, and the tests and records to request.",
+  keywords: "loading arm RFQ, marine loading arm specification, truck loading arm RFQ, OCIMF marine loading arms, ISO 16904 LNG transfer arm, emergency release system loading arm, QCDC coupler, loading arm working envelope",
+  image: "/images/blog/heroes/loading-arm-rfq-marine-truck-rail-envelope-coupler-emergency-release-records.webp",
+  imageAlt: "Diagram showing six parts of a loading arm RFQ: duty and vehicle, product data, working envelope, coupler, release and bonding, and tests and records.",
+  related: ["industrial-hose-assembly-rfq-service-ends-traceability","flame-arrester-rfq-deflagration-detonation-end-of-line-in-line-mesg-records","asme-b16-5-flange-pressure-classes"]
+},
+{
   slug: "flame-arrester-rfq-deflagration-detonation-end-of-line-in-line-mesg-records",
   title: "Flame Arrester RFQs: End-of-Line or In-Line, Deflagration or Detonation, Gas and MESG, Operating Limits, Pressure Drop and Records",
   short: "State location and flame event, standard and edition, gases and MESG, maximum operating pressure and temperature, flow and pressure drop, burning duty, materials and test records before comparing arrester quotations.",
