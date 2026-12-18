@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "hydraulic-accumulator-rfq-bladder-piston-diaphragm-volume-precharge-ped-records": {
+    title: "Hydraulic Accumulator RFQ: Type, Precharge, PED, Records",
+    description: "What to put in a hydraulic accumulator RFQ: bladder, piston or diaphragm, pressures and gas volume, nitrogen precharge, fluid, PED category and records."
+  },
   "loading-arm-rfq-marine-truck-rail-envelope-coupler-emergency-release-records": {
     title: "Loading Arm RFQ: Envelope, Coupler, Emergency Release",
     description: "What to put in a loading arm RFQ: marine, truck or rail duty, product data, working envelope, coupler, emergency release, bonding, tests and records."

@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "hydraulic-accumulator-rfq-bladder-piston-diaphragm-volume-precharge-ped-records",
+  title: "Hydraulic Accumulator RFQs: Bladder, Piston or Diaphragm, Volume and Pressures, Precharge, Fluid, PED Category, Safety Block and Records",
+  short: "State accumulator type and duty, working pressures and gas volume, precharge and its temperature, fluid and seals, pressure equipment rules and code, safety block scope and records before comparing accumulator quotations.",
+  tagline: "\"Accumulator, 10 litre, 350 bar\" gives a size and rating but not the duty.",
+  category: "pressure-vessels-tanks",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-12-18",
+  dateModified: "2026-12-18",
+  dateLabel: "18 December 2026",
+  readTime: "8 min read",
+  description: "What to put in a hydraulic accumulator RFQ: bladder, piston or diaphragm type, EN 14359, duty, p0, p1 and p2 pressures and gas volume, nitrogen precharge and temperature, fluid and elastomer, PED 2014/68/EU category or other code, safety and isolation block, and the tests and records to request.",
+  keywords: "hydraulic accumulator RFQ, bladder accumulator specification, piston accumulator RFQ, diaphragm accumulator, accumulator precharge pressure, EN 14359 accumulator, PED accumulator category, accumulator safety block",
+  image: "/images/blog/heroes/hydraulic-accumulator-rfq-bladder-piston-diaphragm-volume-precharge-ped-records.webp",
+  imageAlt: "Diagram showing six parts of a hydraulic accumulator RFQ: type and duty, volume and pressures, precharge and temperature, fluid and seals, code and approvals, and safety block and records.",
+  related: ["pressure-vessel-nameplates-data-reports-replacement-rfq","valve-actuator-replacement-rfq-compatibility","elastomer-seal-storage-shelf-life-records-buyers"]
+},
+{
   slug: "loading-arm-rfq-marine-truck-rail-envelope-coupler-emergency-release-records",
   title: "Loading Arm RFQs: Marine, Truck or Rail, Product Data, Working Envelope, Couplers, Emergency Release, Bonding and Records",
   short: "State marine, truck or rail duty, product and flow data, the working envelope, coupler, shutdown and release functions, bonding or insulation, and test records before comparing loading arm quotations.",
