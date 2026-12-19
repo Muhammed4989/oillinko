@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "o-ring-rfq-iso-3601-as568-size-compound-hardness-rgd-backup-rings-records": {
+    title: "O-Ring RFQ: Size Code, Compound, Hardness, RGD, Records",
+    description: "What to put in an O-ring RFQ: ISO 3601 or AS568 size, the compound not just the polymer, hardness, service data, gas decompression tests, back-up rings."
+  },
   "hydraulic-accumulator-rfq-bladder-piston-diaphragm-volume-precharge-ped-records": {
     title: "Hydraulic Accumulator RFQ: Type, Precharge, PED, Records",
     description: "What to put in a hydraulic accumulator RFQ: bladder, piston or diaphragm, pressures and gas volume, nitrogen precharge, fluid, PED category and records."

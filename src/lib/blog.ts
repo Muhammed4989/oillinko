@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "o-ring-rfq-iso-3601-as568-size-compound-hardness-rgd-backup-rings-records",
+  title: "O-Ring RFQs: ISO 3601 or AS568 Size, Compound, Hardness, Gas Decompression, Back-Up Rings and Records",
+  short: "Give the size by standard and code, the compound rather than only the polymer, hardness and service conditions, RGD and sour service evidence, back-up rings and records before comparing O-ring quotations.",
+  tagline: "\"FKM O-ring 2-222\" names a size and a polymer family, not a compound.",
+  category: "gaskets-sealing",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-12-19",
+  dateModified: "2026-12-19",
+  dateLabel: "19 December 2026",
+  readTime: "7 min read",
+  description: "What to put in an O-ring RFQ: ISO 3601-1 or AS568 size code with d1 and d2, the named compound or material specification, Shore A hardness, fluids, pressure and temperature, ISO 23936-2 or NORSOK M-710 gas decompression evidence, back-up rings and the records to request.",
+  keywords: "O-ring RFQ, O-ring specification, ISO 3601-1 O-ring size, AS568 dash number, O-ring compound, rapid gas decompression O-ring, NORSOK M-710 O-ring, ISO 23936-2 elastomer, O-ring back-up ring",
+  image: "/images/blog/heroes/o-ring-rfq-iso-3601-as568-size-compound-hardness-rgd-backup-rings-records.webp",
+  imageAlt: "Diagram showing six parts of an O-ring RFQ: size standard and code, compound and specification, hardness, service conditions, gas decompression and sour service, and back-up rings and records.",
+  related: ["elastomer-seal-storage-shelf-life-records-buyers","elastomer-hardness-reports-shore-a-irhd-acceptance","gaskets-and-sealing-products-explained"]
+},
+{
   slug: "hydraulic-accumulator-rfq-bladder-piston-diaphragm-volume-precharge-ped-records",
   title: "Hydraulic Accumulator RFQs: Bladder, Piston or Diaphragm, Volume and Pressures, Precharge, Fluid, PED Category, Safety Block and Records",
   short: "State accumulator type and duty, working pressures and gas volume, precharge and its temperature, fluid and seals, pressure equipment rules and code, safety block scope and records before comparing accumulator quotations.",
