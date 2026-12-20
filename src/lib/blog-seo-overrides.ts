@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "surface-safety-valve-rfq-ssv-usv-api-6a-6av1-actuator-sandy-service-records": {
+    title: "Surface Safety Valve RFQ: SSV, API 6A, Actuator, 6AV1",
+    description: "What to put in an SSV, USV or BSDV RFQ: API 6A ratings, actuator supply and fail-closed data, API 6AV1 sandy service validation, repair limits, records."
+  },
   "o-ring-rfq-iso-3601-as568-size-compound-hardness-rgd-backup-rings-records": {
     title: "O-Ring RFQ: Size Code, Compound, Hardness, RGD, Records",
     description: "What to put in an O-ring RFQ: ISO 3601 or AS568 size, the compound not just the polymer, hardness, service data, gas decompression tests, back-up rings."

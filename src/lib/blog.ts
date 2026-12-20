@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "surface-safety-valve-rfq-ssv-usv-api-6a-6av1-actuator-sandy-service-records",
+  title: "Surface Safety Valve RFQs: SSV, USV or BSDV, API 6A Ratings, Actuator, API 6AV1 Sandy Service Validation and Records",
+  short: "Name the device, give the API 6A valve ratings, the actuator supply and closing requirement, any API 6AV1 sandy service class, accessories and records before comparing SSV quotations.",
+  tagline: "\"3 1/16 in 5,000 psi SSV\" gives a size and a pressure, not a valve and actuator.",
+  category: "wellhead-production-equipment",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-12-20",
+  dateModified: "2026-12-20",
+  dateLabel: "20 December 2026",
+  readTime: "7 min read",
+  description: "What to put in a surface safety valve RFQ: SSV, USV or BSDV, API 6A size, end connections, pressure, temperature and material class, PSL and PR, actuator supply and fail-closed data, API 6AV1 Class II or III validation, repair limits and records.",
+  keywords: "surface safety valve RFQ, SSV specification, wellhead surface safety valve, underwater safety valve USV, boarding shutdown valve BSDV, API 6AV1 sandy service, API 6A safety valve, SSV actuator, API 6AV2 SSV repair",
+  image: "/images/blog/heroes/surface-safety-valve-rfq-ssv-usv-api-6a-6av1-actuator-sandy-service-records.webp",
+  imageAlt: "Diagram showing six parts of a surface safety valve RFQ: duty and location, valve rating, actuator, validation, accessories and records.",
+  related: ["api-6a-psl-pr-levels-wellhead-equipment-buyers-guide","production-choke-rfq-api-6a-positive-adjustable-orifice-trim-ratings-records","wellhead-and-christmas-tree-equipment-explained"]
+},
+{
   slug: "o-ring-rfq-iso-3601-as568-size-compound-hardness-rgd-backup-rings-records",
   title: "O-Ring RFQs: ISO 3601 or AS568 Size, Compound, Hardness, Gas Decompression, Back-Up Rings and Records",
   short: "Give the size by standard and code, the compound rather than only the polymer, hardness and service conditions, RGD and sour service evidence, back-up rings and records before comparing O-ring quotations.",
