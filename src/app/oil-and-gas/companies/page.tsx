@@ -15,8 +15,16 @@ import { companyProfilePath, getCompanyProfile } from "@/lib/company-profiles";
 const logos: Record<string, { src: string; sourcePage: string; attribution?: string | null; license?: string | null; licenseUrl?: string | null }> = logoRecords;
 
 type Props = { searchParams: Promise<Record<string, string | string[] | undefined>> };
-const title = "Global Oil & Gas Companies & Manufacturers Directory";
-const description = "Explore oil and gas manufacturers, technology providers, engineering companies and energy operators worldwide. Search by company type and specialty.";
+const title = `Oil & Gas Companies and Suppliers – ${companies.length} Listings`;
+const description = `Search ${companies.length} oil and gas companies by name, country or specialty. Find equipment manufacturers, service providers and operators, with links to official sites.`;
+
+const featuredSpecialties = [
+  ["pumps", "Pumps"],
+  ["valves", "Valves"],
+  ["piping", "Piping"],
+  ["instrumentation", "Instrumentation"],
+  ["drilling", "Drilling"],
+] as const;
 
 export async function generateMetadata({ searchParams }: Props): Promise<Metadata> {
   const query = await searchParams;
@@ -45,13 +53,30 @@ export default async function CompaniesPage({ searchParams }: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} />
       <BreadcrumbBar><nav aria-label="Breadcrumb" className="flex flex-wrap gap-2 text-sm text-muted"><Link href="/">Home</Link><span aria-hidden="true">/</span><Link href="/oil-and-gas">Oil & Gas</Link><span aria-hidden="true">/</span><span aria-current="page">Companies</span></nav></BreadcrumbBar>
       <section aria-labelledby="directory-title" className="mx-auto max-w-6xl px-4 py-10">
-        <header className="mb-10"><p className="text-sm font-semibold uppercase tracking-widest text-accent">The global industry, in one place</p>
-          <h1 className="mt-3 max-w-4xl text-3xl font-bold tracking-tight sm:text-5xl">Global oil & gas<br className="hidden sm:block" /> company directory.</h1>
-          <p className="mt-5 max-w-3xl text-lg leading-relaxed text-muted">Explore equipment manufacturers, oilfield technology providers, engineering companies and energy operators. Connect an industry name with the equipment, services and project requirements behind it.</p>
+        <header className="mb-10"><p className="text-sm font-semibold uppercase tracking-widest text-accent">Independent company directory</p>
+          <h1 className="mt-3 max-w-4xl text-3xl font-bold tracking-tight sm:text-5xl">Oil &amp; gas companies and suppliers</h1>
+          <p className="mt-5 max-w-3xl text-lg leading-relaxed text-muted">Search by company name or headquarters country, or choose a specialty below. Use the company type filter to separate manufacturers and service providers from operators.</p>
           <div className="mt-7 flex flex-wrap gap-x-8 gap-y-3 border-t border-line pt-5 text-sm"><span><strong className="text-xl">{companies.length}</strong> company references</span><span><strong className="text-xl">{Object.keys(companyRoles).length}</strong> company types</span><span><strong className="text-xl">{Object.keys(companySpecialties).length}</strong> specialties</span></div></header>
-        <h2 id="directory-title" className="mb-5 text-2xl font-bold">Explore the directory</h2>
+        <h2 id="directory-title" className="mb-5 scroll-mt-24 text-2xl font-bold">Find companies by specialty</h2>
+        {!filters.search && !filters.role && !filters.specialty && (
+          <nav aria-label="Browse companies by specialty" className="mb-5 flex flex-wrap gap-2">
+            {featuredSpecialties.map(([specialty, label]) => {
+              const selection = { search: "", role: "", specialty };
+              const count = filterCompanies(selection).length;
+              return count > 0 && (
+                <Link
+                  key={specialty}
+                  href={companySearchUrl(selection) + "#directory-title"}
+                  className="inline-flex min-h-11 items-center gap-2 rounded-full border border-line bg-white px-4 py-2 text-sm font-semibold hover:border-accent"
+                >
+                  {label} <span className="text-muted">({count})</span>
+                </Link>
+              );
+            })}
+          </nav>
+        )}
         <CompanyFilterForm key={companySearchUrl(filters)} filters={filters} />
-        <p className="mt-5 max-w-4xl text-sm leading-relaxed text-muted">An independent industry reference. Listings do not imply a customer relationship, partnership, authorised distribution or endorsement of Oillinko. Headquarters identify the company base; product manufacturing origin is confirmed separately for each offer.</p>
+        <p className="mt-5 max-w-4xl text-sm leading-relaxed text-muted">An independent industry reference. Listings do not imply a customer relationship, partnership, authorised distribution or endorsement of Oillinko. Confirm the manufacturing site for each offer.{" "}<Link href="/suppliers#supplier-checklist" className="font-semibold text-accent underline underline-offset-4">Compare suppliers with the RFQ checklist</Link></p>
         <p role="status" className="my-6 text-sm font-medium">{results.length} of {companies.length} companies · A–Z</p>
         <ul className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
           {results.map(company => <li key={company.id} id={company.id} data-company-id={company.id} className="flex min-w-0 [overflow-wrap:anywhere] scroll-mt-24 flex-col rounded-xl border border-line bg-white p-6">

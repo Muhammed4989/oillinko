@@ -11,7 +11,13 @@ const link = "text-accent underline underline-offset-4";
 
 export default function Article() {
   return <><BlogPostHeader post={post}/><Prose post={post}>
-    <p className={paragraph}><strong>Country of dispatch means the country from which goods are sent on the shipment being described.</strong> In an equipment RFQ, it identifies the proposed shipping location, not proof of where the equipment was made. Country of manufacture records where the product was made; customs country of origin is determined under the applicable origin rules. These countries can differ. For a customs declaration, follow the destination&apos;s specific dispatch-field instructions rather than copying a warehouse address without review.</p>
+    <p className={paragraph}>If a quotation lists a factory in one country and a warehouse in another, ask <strong>where the goods will leave from for this order</strong>. That answer gives you the proposed dispatch country. The factory address identifies the place of manufacture. The customs origin depends on the rules that apply to the goods.</p>
+    <p className={paragraph}>On a tracking page, a message such as “dispatched to the destination country” describes movement toward the destination. To find the dispatch country, check the sender’s shipment record or the ship-from field on the transport document. For a customs declaration, check the instructions of the importing authority.</p>
+    <nav aria-label="Dispatch guide shortcuts" className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium">
+      <a className={link} href="#dispatch-origin-comparison">Compare the four country fields</a>
+      <a className={link} href="#dispatch-example">See a completed shipment example</a>
+      <a className={link} href="#dispatch-and-transit">Check a transit stop</a>
+    </nav>
     <p className={paragraph}>The <a className={link} href="https://www.wcoomd.org/en/topics/origin/overview/faq-origin.aspx" target="_blank" rel="noopener noreferrer">World Customs Organization origin FAQ</a> distinguishes a good&apos;s origin from provenance, including the last country it passed through. Origin rules depend on the applicable trade regime and may involve substantial transformation. Ask for the factual manufacturing country and, separately, the customs origin declared for the intended import. Neither answer is established by the seller&apos;s office address.</p>
 
     <h2 id="dispatch-origin-comparison" className={heading}>Country of dispatch vs country of origin at a glance</h2>
@@ -25,8 +31,15 @@ export default function Article() {
         <tr className="border-b border-line"><th scope="row" className="p-2 align-top sm:p-3">Seller&apos;s country</th><td className="p-2 align-top sm:p-3">Where the contracting or invoicing entity is based.</td><td className="p-2 align-top sm:p-3">Legal entity and invoice address, separate from factory and shipment details.</td></tr>
       </tbody>
     </table>
-    <h2 id="dispatch-example" className={heading}>Example: manufactured in Italy, dispatched from the UAE</h2>
-    <p className={paragraph}>Consider an illustrative quotation for a valve manufactured in Italy, held in a UAE distributor&apos;s stock and offered for shipment from that warehouse to a buyer in Turkey. Record Italy as the stated manufacturing country and the UAE warehouse as the proposed ship-from location. Record the actual seller separately. Ask for the customs-origin declaration and supporting evidence for the Turkish import; do not infer them from the dispatch address. This is a purchasing example, not an Oillinko stock claim or a customs ruling.</p>
+    <h2 id="dispatch-example" className={heading}>Which country goes on the quotation?</h2>
+    <p className={paragraph}>Suppose a buyer in Türkiye orders a valve made in Italy. A distributor will ship the valve from its warehouse in the United Arab Emirates. Here is how the buyer could record the offer.</p>
+    <dl className="mt-5 grid gap-4 rounded-lg border border-line bg-oil-800 p-5 text-sm sm:grid-cols-2">
+      <div><dt className="font-semibold">Country of dispatch</dt><dd className="mt-1 text-muted">United Arab Emirates, where this shipment starts.</dd></div>
+      <div><dt className="font-semibold">Country of manufacture</dt><dd className="mt-1 text-muted">Italy, subject to the factory record for the valve.</dd></div>
+      <div><dt className="font-semibold">Destination country</dt><dd className="mt-1 text-muted">Türkiye, where the buyer will receive the valve.</dd></div>
+      <div><dt className="font-semibold">Customs country of origin</dt><dd className="mt-1 text-muted">Awaiting confirmation under the applicable origin rules.</dd></div>
+    </dl>
+    <p className={paragraph}>Record the contracting seller separately. Ask for the proposed origin and supporting evidence for the intended import. Keep the origin field open until you have that evidence, even when the warehouse can ship immediately.</p>
     <h2 id="dispatch-and-transit" className={heading}>Does a transit stop change the country of dispatch?</h2>
     <p className={paragraph}>A transit stop is not automatically a new dispatch country for customs purposes. For example, <a className={link} href="https://www.gov.uk/government/publications/cds-uk-trade-tariff-volume-3-import-declaration-completion-guide/group-5-dates-times-periods-places-countries-and-regions#de-data-element-514-country-of-dispatchexport-code" target="_blank" rel="noopener noreferrer">HMRC&apos;s UK import instructions for the dispatch field</a> distinguish simple transit from specified intermediate events such as consolidation or a commercial transaction. These are UK instructions, not a universal rule for every destination. Give the declarant the route and relevant intermediate events, and keep the RFQ&apos;s physical ship-from information separate from the final customs entry.</p>
     <figure className="mt-8"><SiteImage src={post.image} width={1200} height={630} sizes="(max-width: 768px) 100vw, 768px" className="h-auto w-full rounded-xl border border-line" alt="Equipment RFQ diagram showing separate fields for manufacturing country, customs origin, dispatch location and supporting evidence."/><figcaption className="mt-3 text-sm text-muted">Four distinct fields prevent a warehouse location from becoming a false manufacturing claim.</figcaption></figure>
