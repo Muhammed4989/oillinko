@@ -44,20 +44,13 @@ export const metadata: Metadata = {
     title: `${site.name} — Oil & Gas Equipment Sourcing & Procurement`,
     description: site.metaDescription,
     url: site.domain,
-    images: [
-      {
-        url: "/images/refinery-hazy-unsplash.jpg",
-        width: 1600,
-        height: 1067,
-        alt: "Oillinko — Oil & Gas Equipment Sourcing & Procurement",
-      },
-    ],
+    images: [{ url: "/opengraph-image.png", width: 1200, height: 630, alt: site.name + " — " + site.tagline }],
   },
   twitter: {
     card: "summary_large_image",
     title: `${site.name} — Oil & Gas Equipment Sourcing & Procurement`,
     description: site.metaDescription,
-    images: ["/images/refinery-hazy-unsplash.jpg"],
+    images: ["/opengraph-image.png"],
   },
   robots: {
     index: true,
@@ -109,8 +102,9 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-background text-foreground">
+        <a href="#main-content" className="fixed left-4 top-4 z-[60] -translate-y-24 rounded bg-white px-5 py-3 font-semibold text-accent shadow-md focus:translate-y-0">Skip to main content</a>
         <Header />
-        <main className="flex-1">{children}</main>
+        <main id="main-content" tabIndex={-1} className="flex-1 scroll-mt-20">{children}</main>
         <Footer />
         <script
           type="application/ld+json"

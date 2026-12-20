@@ -1,10 +1,15 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 import SiteImage from "@/components/SiteImage";
 import { PageHeader } from "@/components/ui";
 import { filterCatalogue, sectors } from "@/lib/catalogue";
 import { industryImages } from "@/lib/industry-images";
-export const metadata: Metadata={title:"Oil & Gas Industries — Equipment & Services",description:"Explore sourcing requirements across exploration, drilling, production, pipelines, refining, gas, offshore, power and water sectors.",alternates:{canonical:"/industries"}};
+export const metadata: Metadata = pageMetadata(
+  "Oil & Gas Industries — Equipment & Services",
+  "Explore sourcing requirements across exploration, drilling, production, pipelines, refining, gas, offshore, power and water sectors.",
+  "/industries",
+);
 export default function IndustriesPage() {
   return (
     <>

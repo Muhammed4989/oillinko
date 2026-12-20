@@ -1,13 +1,13 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CtaBand, PageHeader } from "@/components/ui";
 
-export const metadata: Metadata = {
-  title: "Oil and Gas Industry Suppliers: How to Evaluate Them",
-  description:
-    "How to evaluate oil and gas material and equipment suppliers: the evidence to request on production capability, certificates, testing, qualifications and delivery.",
-  alternates: { canonical: "/suppliers" },
-};
+export const metadata: Metadata = pageMetadata(
+  "Oil and Gas Industry Suppliers: How to Evaluate Them",
+  "How to evaluate oil and gas material and equipment suppliers: the evidence to request on production capability, certificates, testing, qualifications and delivery.",
+  "/suppliers",
+);
 
 const regions = [
   {

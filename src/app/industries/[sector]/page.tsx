@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
@@ -14,7 +15,7 @@ export async function generateMetadata({params,searchParams}:Props):Promise<Meta
  const {sector}=await params;const s=sectors.find(s=>s.id===sector);if(!s)return {};
  const query=await searchParams;const title=`${s.name} Equipment & Services`;const url=`/industries/${s.id}`;
  const description=industryGuides[s.id]?.description??s.description;
- return {title,description,alternates:{canonical:url},openGraph:{title,description,url},...(Object.values(query).some(Boolean)?{robots:{index:false,follow:true,googleBot:{index:false,follow:true}}}:{})};
+ return {...pageMetadata(title,description,url),...(Object.values(query).some(Boolean)?{robots:{index:false,follow:true,googleBot:{index:false,follow:true}}}:{})};
 }
 export default async function SectorPage({params,searchParams}:Props){
  const {sector}=await params;const s=sectors.find(s=>s.id===sector);if(!s)notFound();

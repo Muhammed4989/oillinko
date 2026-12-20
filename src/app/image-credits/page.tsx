@@ -1,10 +1,12 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 import { PageHeader } from "@/components/ui";
 
-export const metadata: Metadata = {
-  title: "Image credits",
-  alternates: { canonical: "/image-credits" },
-};
+export const metadata: Metadata = pageMetadata(
+  "Image credits",
+  "Find the sources, authors and reuse licences for equipment photographs used on Oillinko’s oil and gas procurement website.",
+  "/image-credits",
+);
 
 export default function ImageCreditsPage() {
   return <>

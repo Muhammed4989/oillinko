@@ -1,13 +1,13 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 import Image from "@/components/SiteImage";
 import { CtaBand, PageHeader } from "@/components/ui";
 
-export const metadata: Metadata = {
-  title: "Quality & Compliance",
-  description:
-    "Quality planning for oil and gas procurement: confirm applicable standards, material certification, testing, inspection and documentation for each proposed order.",
-  alternates: { canonical: "/quality" },
-};
+export const metadata: Metadata = pageMetadata(
+  "Equipment Inspection, Certification & Quality Control",
+  "Quality planning for oil and gas procurement: confirm applicable standards, material certification, testing, inspection and documentation for each proposed order.",
+  "/quality",
+);
 
 const standards = [
   { code: "ANSI B16.5", text: "Pipe flanges and flanged fittings — dimensions and pressure ratings" },

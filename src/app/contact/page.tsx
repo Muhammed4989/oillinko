@@ -1,13 +1,13 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 import { PageHeader } from "@/components/ui";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "Contact",
-  description:
-    "Contact Oillinko — international oil and gas equipment sourcing and procurement consultancy, with its office in Istanbul, Turkey.",
-  alternates: { canonical: "/contact" },
-};
+export const metadata: Metadata = pageMetadata(
+  "Contact the Istanbul Procurement Office",
+  "Contact Oillinko — international oil and gas equipment sourcing and procurement consultancy, with its office in Istanbul, Turkey.",
+  "/contact",
+);
 
 const cards = [
   {
@@ -21,6 +21,12 @@ const cards = [
     value: site.headOffice.phone,
     href: `tel:${site.headOffice.phone.replace(/\s/g, "")}`,
     hint: site.headOffice.country,
+  },
+  {
+    title: "Request a quote",
+    value: "Send your requirements",
+    href: "/rfq",
+    hint: "Attach a BOQ or describe the equipment or service you need",
   },
 ];
 

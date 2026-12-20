@@ -1,8 +1,10 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import BreadcrumbBar from "@/components/BreadcrumbBar";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import RfqForm from "@/components/RfqForm";
+import { rfqOptions } from "@/lib/rfq-options";
 import { companies, companyDirectoryPath } from "@/lib/companies";
 import { companyProfilePath, companyProfiles, getCompanyProfile } from "@/lib/company-profiles";
 import { site } from "@/lib/site";
@@ -24,13 +26,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const path = companyProfilePath(company.id);
   const title = `${company.name} | Industrial Valve Manufacturer Profile`;
   const description = `${company.name} company profile, industrial valve references and quotation qualification notes for Oillinko buyers.`;
-  return {
-    title,
-    description,
-    alternates: { canonical: path },
-    openGraph: { title, description, url: site.domain + path, type: "website" },
-    twitter: { title, description },
-  };
+  return pageMetadata(title, description, path);
 }
 
 export default async function CompanyProfilePage({ params }: Props) {
@@ -76,7 +72,7 @@ export default async function CompanyProfilePage({ params }: Props) {
         </aside>
       </div>
 
-      <section id="company-enquiry" aria-labelledby="company-enquiry-title" className="mx-auto mt-16 max-w-3xl scroll-mt-24 border-t border-line pt-14"><p className="text-sm font-semibold uppercase tracking-wider text-accent">Enquiry managed by Oillinko</p><h2 id="company-enquiry-title" className="mt-3 text-3xl font-bold">Request a quotation for this valve range</h2><p className="mt-4 leading-relaxed text-muted">Send the valve datasheet, quantity, project standards, documentation requirements, required manufacturing origin and delivery country. Your request comes to Oillinko for review and manual supplier coordination.</p><div className="mt-7 rounded-xl border border-line bg-white p-5 sm:p-8"><RfqForm initialCategory="Valves & Actuation" initialItem={`${company.name} — valve model / project reference`} initialKind="Equipment" sourcePage={path} /></div></section>
+      <section id="company-enquiry" aria-labelledby="company-enquiry-title" className="mx-auto mt-16 max-w-3xl scroll-mt-24 border-t border-line pt-14"><p className="text-sm font-semibold uppercase tracking-wider text-accent">Enquiry managed by Oillinko</p><h2 id="company-enquiry-title" className="mt-3 text-3xl font-bold">Request a quotation for this valve range</h2><p className="mt-4 leading-relaxed text-muted">Send the valve datasheet, quantity, project standards, documentation requirements, required manufacturing origin and delivery country. Your request comes to Oillinko for review and manual supplier coordination.</p><div className="mt-7 rounded-xl border border-line bg-white p-5 sm:p-8"><RfqForm options={rfqOptions} initialCategory="Valves & Actuation" initialItem={`${company.name} — valve model / project reference`} initialKind="Equipment" sourcePage={path} /></div></section>
     </section>
   </>;
 }

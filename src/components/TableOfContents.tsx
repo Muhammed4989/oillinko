@@ -26,9 +26,13 @@ function useTocHeadings(containerId: string) {
     setHeadings(nodes.map((n) => ({ id: n.id, text: n.textContent || "" })));
 
     if (window.location.hash) {
-      const target = document.getElementById(
-        decodeURIComponent(window.location.hash.slice(1)),
-      );
+      let id = window.location.hash.slice(1);
+      try {
+        id = decodeURIComponent(id);
+      } catch {
+        // A pasted fragment can contain a literal percent sign.
+      }
+      const target = document.getElementById(id);
       if (target) {
         window.requestAnimationFrame(() => {
           const y =

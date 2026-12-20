@@ -138,6 +138,8 @@ function checkHtml(html,url,item){
   const body=html.match(/<article[^>]*data-product-content[^>]*>([\s\S]*?)<\/article>/)?.[1];assert(body,'Product content: '+url);
   const words=body.replace(/<[^>]+>/g,' ').replace(/&[a-z#0-9]+;/gi,' ').split(/\s+/).filter(Boolean).length;
   assert(words>=700,'Rendered word count: '+url);
+  assert(html.includes('href="#request"') && html.includes('id="request"'), 'Enquiry shortcut: '+url);
+  assert(html.includes('Your enquiry goes to the Oillinko team'), 'Enquiry recipient: '+url);
   assert(html.indexOf('<form')>html.indexOf('</article>'),'Content before form: '+url);
   for(const name of ['equipment_or_service','required_manufacturing_origin','delivery_country'])assert(html.includes('name="'+name+'"'),'RFQ field '+name+': '+url);
   assert(html.includes('name="equipment_or_service"')&&html.includes(item.name.replace(/&/g,'&amp;')),'Product context: '+url);
@@ -145,7 +147,22 @@ function checkHtml(html,url,item){
 }
 if(process.argv.includes('--build')){
  const app=path.join(__dirname,'../.next/server/app');const sitemap=fs.readFileSync(path.join(app,'sitemap.xml.body'),'utf8');
- for(const profile of companyProfiles){const url=companyProfilePath(profile.companyId);assert(sitemap.includes('<loc>https://oillinko.com'+url+'</loc>'),'Company profile sitemap: '+url);const html=fs.readFileSync(path.join(app,url+'.html'),'utf8');assert.equal((html.match(/<h1(?:\s|>)/g)??[]).length,1,'Company profile H1: '+url);assert(html.includes('rel="canonical" href="https://oillinko.com'+url+'"'),'Company profile canonical: '+url);assert(html.includes('The file is retained for sourcing review and is not published on the website.'),'Company catalogue privacy note: '+url);}
+ for (const profile of companyProfiles) {
+  const url = companyProfilePath(profile.companyId);
+  assert(sitemap.includes('<loc>https://oillinko.com' + url + '</loc>'), 'Company profile sitemap: ' + url);
+  const html = fs.readFileSync(path.join(app, url + '.html'), 'utf8');
+  assert.equal((html.match(/<h1(?:\s|>)/g) ?? []).length, 1, 'Company profile H1: ' + url);
+  assert(html.includes('rel="canonical" href="https://oillinko.com' + url + '"'), 'Company profile canonical: ' + url);
+  // The supplied catalogue is private. Published sources and file retention are separate questions.
+  if (profile.companyId === "shandong-hugong-valve") {
+   assert(!html.includes("The file is retained for sourcing review"), "Unverified retention claim: " + url);
+   const links = html.matchAll(/(?:href|src)="([^"]+\.(?:pdf|docx?|xlsx?|zip)(?:[?#][^"]*)?)"/gi);
+   for (const [, href] of links) {
+    assert(profile.sourceLinks.some(source => source.href === href.replaceAll("&amp;", "&")), "Unlisted file link: " + url);
+   }
+   assert(html.includes("independent directory profile") && html.includes("require verification against the specific quotation"), "Qualification notice: " + url);
+  }
+ }
  for(const url of allPaths)assert(sitemap.includes('<loc>https://oillinko.com'+url+'</loc>'),'Sitemap: '+url);
  assert(!sitemap.includes('<loc>https://oillinko.com/equipment'),'Legacy URLs in sitemap');
  for(const route of products)checkHtml(fs.readFileSync(path.join(app,route.url+'.html'),'utf8'),route.url,route.item);

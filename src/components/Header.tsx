@@ -21,8 +21,8 @@ export function Logo() {
       <Image
         src="/images/Oillinko_Logo_Horizontal_WhiteBG.png"
         alt="Oillinko"
-        width={1800}
-        height={520}
+        width={139}
+        height={40}
         priority
         className="h-10 w-auto rounded"
       />
@@ -35,7 +35,9 @@ export default function Header() {
   const toggleRef = useRef<HTMLButtonElement>(null);
 
   return (
-    <header className="sticky top-0 z-50 border-b border-line bg-oil-900/90 backdrop-blur" onKeyDown={(event) => {
+    <header className="sticky top-0 z-50 border-b border-line bg-oil-900/90 backdrop-blur" onBlur={(event) => {
+      if (open && event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) setOpen(false);
+    }} onKeyDown={(event) => {
       if (event.key === "Escape" && open) {
         event.preventDefault();
         setOpen(false);
@@ -44,7 +46,7 @@ export default function Header() {
     }}>
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4">
         <Logo />
-        <nav className="hidden items-center gap-4 text-sm text-muted lg:flex">
+        <nav aria-label="Main navigation" className="hidden items-center gap-4 text-sm text-muted lg:flex">
           {nav.map((n) => (
             <Link key={n.href} href={n.href} className="transition-colors hover:text-foreground">
               {n.label}
@@ -75,7 +77,7 @@ export default function Header() {
         </button>
       </div>
       {open && (
-        <nav id="mobile-navigation" className="max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-line bg-oil-900 px-4 py-4 lg:hidden">
+        <nav id="mobile-navigation" aria-label="Main navigation" className="max-h-[calc(100dvh-4rem)] overflow-y-auto border-t border-line bg-oil-900 px-4 py-4 lg:hidden">
           <div className="flex flex-col gap-3 text-muted">
             {nav.map((n) => (
               <Link key={n.href} href={n.href} onClick={() => setOpen(false)} className="hover:text-foreground">

@@ -1,12 +1,12 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 import { CtaBand, PageHeader } from "@/components/ui";
 
-export const metadata: Metadata = {
-  title: "How It Works",
-  description:
-    "How Oillinko procurement works: send your BOQ, review proposed offers and supplier evidence, and agree inspection, documentation and delivery responsibilities.",
-  alternates: { canonical: "/how-it-works" },
-};
+export const metadata: Metadata = pageMetadata(
+  "How Oil & Gas Equipment Procurement Works",
+  "How Oillinko procurement works: send your BOQ, review proposed offers and supplier evidence, and agree inspection, documentation and delivery responsibilities.",
+  "/how-it-works",
+);
 
 const steps = [
   {

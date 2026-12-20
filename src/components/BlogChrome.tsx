@@ -56,6 +56,15 @@ export function BlogBreadcrumbHeader({ crumbs }: { crumbs: { name: string; href:
   return <BreadcrumbBar><BlogBreadcrumb items={crumbs} /></BreadcrumbBar>;
 }
 
+export function latestArticleUpdate(posts: BlogPost[]) {
+  const date = posts.reduce((latest, post) => post.dateModified > latest ? post.dateModified : latest, "");
+  if (!date) return undefined;
+  const label = new Date(`${date}T00:00:00Z`).toLocaleDateString("en-GB", {
+    day: "numeric", month: "long", year: "numeric", timeZone: "UTC",
+  });
+  return { date, label };
+}
+
 export function BlogPageHeader({ label, title, description, published, updated, readTime }: { label: string; title: string; description: string; published?: { date: string; label: string }; updated?: { date: string; label: string }; readTime?: string }) {
   return (
     <header className="mb-8">
@@ -136,7 +145,7 @@ function BlogRelatedReading({ post }: { post: BlogPost }) {
 export function Prose({ children, post }: { children: React.ReactNode; post: BlogPost }) {
   return (
     <div className="mx-auto grid max-w-6xl items-start gap-8 px-4 py-14 sm:grid-cols-[230px_minmax(0,1fr)] lg:grid-cols-[280px_minmax(0,1fr)]">
-      <BlogHierarchy containerId="post-content" />
+      <BlogHierarchy containerId="post-content" currentPost={post} />
       <article id="post-content" className="order-1 min-w-0 max-w-3xl sm:order-2">
         <BlogPostContentHeader post={post} />
         <BlogCover src={postCover(post.slug)} alt={post.imageAlt ?? post.title} />

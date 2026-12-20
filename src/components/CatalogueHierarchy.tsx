@@ -1,3 +1,4 @@
+import HierarchyBranch from "@/components/HierarchyBranch";
 import Link from "next/link";
 import {
   catalogue,
@@ -34,43 +35,13 @@ export default function CatalogueHierarchy({ activeKind, activeGroup, activeItem
           const sectionActive = activeKind === section.kind;
           const sectionGroups = catalogue.filter((group) => group.types.some((item) => (item.kind ?? group.kind) === section.kind));
           return (
-            <details key={section.slug} open={sectionActive} className="group">
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-3 px-4 py-3 text-sm font-semibold marker:content-none">
-                <Link
-                  href={sectionUrl(section.kind)}
-                  aria-current={sectionActive && !activeGroup ? "page" : undefined}
-                  className={sectionActive && !activeGroup ? "text-accent" : "hover:text-accent"}
-                >
-                  {sectionLabel(section.kind)}
-                </Link>
-                <span aria-hidden="true" className="text-lg leading-none text-muted group-open:hidden">
-                  +
-                </span>
-                <span aria-hidden="true" className="hidden text-lg leading-none text-muted group-open:inline">
-                  -
-                </span>
-              </summary>
+            <HierarchyBranch key={section.slug} label={sectionLabel(section.kind)} href={sectionUrl(section.kind)} expanded={sectionActive} current={sectionActive && !activeGroup}>
               <div className="border-t border-line py-2">
                 {sectionGroups.map((group) => {
                   const groupActive = activeGroup?.slug === group.slug && sectionActive;
                   const items = group.types.filter((item) => (item.kind ?? group.kind) === section.kind);
                   return (
-                    <details key={`${section.slug}-${group.slug}`} open={groupActive} className="group/category">
-                      <summary className="flex cursor-pointer list-none items-start justify-between gap-3 px-4 py-2 pl-6 text-sm marker:content-none">
-                        <Link
-                          href={groupUrl(group, section.kind)}
-                          aria-current={groupActive && !activeItem ? "page" : undefined}
-                          className={groupActive && !activeItem ? "font-semibold text-accent" : "text-muted hover:text-accent"}
-                        >
-                          {group.name}
-                        </Link>
-                        <span aria-hidden="true" className="text-base leading-none text-muted group-open/category:hidden">
-                          +
-                        </span>
-                        <span aria-hidden="true" className="hidden text-base leading-none text-muted group-open/category:inline">
-                          -
-                        </span>
-                      </summary>
+                    <HierarchyBranch key={group.slug} nested label={group.name} href={groupUrl(group, section.kind)} expanded={groupActive} current={groupActive && !activeItem}>
                       <ul className="ml-6 border-l border-line py-1">
                         {items.map((item) => {
                           const itemActive = activeItem?.id === item.id;
@@ -91,11 +62,11 @@ export default function CatalogueHierarchy({ activeKind, activeGroup, activeItem
                           );
                         })}
                       </ul>
-                    </details>
+                    </HierarchyBranch>
                   );
                 })}
               </div>
-            </details>
+            </HierarchyBranch>
           );
         })}
       </div>

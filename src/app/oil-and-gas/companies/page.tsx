@@ -1,3 +1,4 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import BreadcrumbBar from "@/components/BreadcrumbBar";
 import type { Metadata } from "next";
 import Link from "next/link";
@@ -5,6 +6,7 @@ import Image from "@/components/SiteImage";
 import CompanyFilterForm from "@/components/CompanyFilterForm";
 import CompanyDirectoryGuide from "@/components/CompanyDirectoryGuide";
 import RfqForm from "@/components/RfqForm";
+import { rfqOptions } from "@/lib/rfq-options";
 import { companies, companyDirectoryPath, companyRoles, companySearchUrl, companySpecialties, filterCompanies, readCompanyFilters } from "@/lib/companies";
 import { site } from "@/lib/site";
 import logoRecords from "@/lib/company-logos.json";
@@ -20,11 +22,8 @@ export async function generateMetadata({ searchParams }: Props): Promise<Metadat
   const query = await searchParams;
   const index = Object.values(query).every(value => !value || (Array.isArray(value) && !value.length));
   return {
-    title, description,
-    alternates: { canonical: companyDirectoryPath },
+    ...pageMetadata(title, description, companyDirectoryPath),
     robots: { index, follow: true, googleBot: { index, follow: true } },
-    openGraph: { title, description, url: site.domain + companyDirectoryPath },
-    twitter: { title, description },
   };
 }
 
@@ -55,7 +54,7 @@ export default async function CompaniesPage({ searchParams }: Props) {
         <p className="mt-5 max-w-4xl text-sm leading-relaxed text-muted">An independent industry reference. Listings do not imply a customer relationship, partnership, authorised distribution or endorsement of Oillinko. Headquarters identify the company base; product manufacturing origin is confirmed separately for each offer.</p>
         <p role="status" className="my-6 text-sm font-medium">{results.length} of {companies.length} companies · A–Z</p>
         <ul className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-          {results.map(company => <li key={company.id} id={company.id} data-company-id={company.id} className="flex min-w-0 scroll-mt-24 flex-col rounded-xl border border-line bg-white p-6">
+          {results.map(company => <li key={company.id} id={company.id} data-company-id={company.id} className="flex min-w-0 [overflow-wrap:anywhere] scroll-mt-24 flex-col rounded-xl border border-line bg-white p-6">
             <div className="flex h-24 items-center justify-center border-b border-line pb-5">{logos[company.id] ? <Image src={logos[company.id].src} alt={`${company.name} logo`} width={160} height={70} className="h-[70px] w-40 object-contain" /> : <span className="text-center text-2xl font-bold tracking-tight">{company.name}</span>}</div>
             <h3 className="mt-5 text-xl font-bold">{company.name}</h3>
             <p className="mt-5 text-sm font-semibold text-accent">{companyRoles[company.role]}</p>
@@ -76,7 +75,7 @@ export default async function CompaniesPage({ searchParams }: Props) {
         <h2 id="company-enquiry-title" className="mt-3 text-3xl font-bold">Tell us what your project needs</h2>
         <p className="mt-4 leading-relaxed text-muted">Share your equipment list, brand or model reference, or service scope. Oillinko will review the requirement and coordinate sourcing with you.</p>
         {selectedCompany && <p className="mt-5 rounded-md border border-line bg-oil-800 p-4">Company reference: <strong>{selectedCompany.name}</strong>. Add the specific model, item or project scope below.</p>}
-        <div className="mt-7 rounded-xl border border-line bg-white p-5 sm:p-8"><RfqForm key={selectedCompany?.id ?? "general"} initialItem={selectedCompany ? `${selectedCompany.name} — model / project reference` : ""} sourcePage={companyDirectoryPath + (selectedCompany ? `?company=${selectedCompany.id}` : "")} /></div>
+        <div className="mt-7 rounded-xl border border-line bg-white p-5 sm:p-8"><RfqForm options={rfqOptions} key={selectedCompany?.id ?? "general"} initialItem={selectedCompany ? `${selectedCompany.name} — model / project reference` : ""} sourcePage={companyDirectoryPath + (selectedCompany ? `?company=${selectedCompany.id}` : "")} /></div>
       </section>
     </>
   );

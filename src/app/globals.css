@@ -47,3 +47,9 @@ body {
 .hero-dark .text-accent { color: #fb923c; }
 :focus-visible { outline: 3px solid #b34408; outline-offset: 3px; }
 input, textarea, select { font-size: 1rem; }
+
+/* Match only this disclosure, even when a parent branch is open. */
+details[open] > .hierarchy-toggle > :first-child,
+details:not([open]) > .hierarchy-toggle > :last-child { display: none; }
+.hierarchy-toggle:focus-visible { outline-offset: -4px; }
+:where(main h2[id], main section[id], main :focus-visible) { scroll-margin-top: 5rem; }

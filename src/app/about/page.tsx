@@ -1,14 +1,14 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 import Image from "@/components/SiteImage";
 import { CtaBand, PageHeader } from "@/components/ui";
 import { site } from "@/lib/site";
 
-export const metadata: Metadata = {
-  title: "About Us",
-  description:
-    "Oillinko is an international oil and gas equipment sourcing and procurement consultancy, with its office in Istanbul, Turkey.",
-  alternates: { canonical: "/about" },
-};
+export const metadata: Metadata = pageMetadata(
+  "About Oillinko’s Oil & Gas Procurement Team",
+  "Oillinko is an international oil and gas equipment sourcing and procurement consultancy, with its office in Istanbul, Turkey.",
+  "/about",
+);
 
 export default function AboutPage() {
   return (

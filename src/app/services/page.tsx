@@ -1,13 +1,13 @@
+import { pageMetadata } from "@/lib/page-metadata";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { CtaBand, PageHeader } from "@/components/ui";
 
-export const metadata: Metadata = {
-  title: "Services",
-  description:
-    "Oil and gas equipment procurement services: sourcing, RFQ and tender management, technical specification review, supplier qualification, quality inspection, expediting and export logistics.",
-  alternates: { canonical: "/services" },
-};
+export const metadata: Metadata = pageMetadata(
+  "Oil & Gas Sourcing and Procurement Services",
+  "Oil and gas equipment procurement services: sourcing, RFQ and tender management, technical specification review, supplier qualification, quality inspection, expediting and export logistics.",
+  "/services",
+);
 
 const services = [
   {
