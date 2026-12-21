@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "flange-isolation-gasket-kit-rfq-type-e-f-d-sleeves-washers-materials-records": {
+    title: "Flange Isolation Kit RFQ: Type E, F, D, Sleeves, Washers",
+    description: "What to put in a flange insulation kit RFQ: flange and facing, Type E, F or D gasket, bolt data, retainer, sleeve and washer materials, CP duty, records."
+  },
   "surface-safety-valve-rfq-ssv-usv-api-6a-6av1-actuator-sandy-service-records": {
     title: "Surface Safety Valve RFQ: SSV, API 6A, Actuator, 6AV1",
     description: "What to put in an SSV, USV or BSDV RFQ: API 6A ratings, actuator supply and fail-closed data, API 6AV1 sandy service validation, repair limits, records."

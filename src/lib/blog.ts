@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "flange-isolation-gasket-kit-rfq-type-e-f-d-sleeves-washers-materials-records",
+  title: "Flange Isolation Kit RFQs: Type E, F or D Gasket, Flange and Bolting Data, Sleeve and Washer Materials, Isolation Duty and Records",
+  short: "State the flange, gasket type, bolting, every kit material, service conditions, isolation duty and records before comparing flange insulation kit quotations.",
+  tagline: "\"Insulating gasket kit, 6 inch, Class 300\" names a joint, not a kit.",
+  category: "gaskets-sealing",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-12-21",
+  dateModified: "2026-12-21",
+  dateLabel: "21 December 2026",
+  readTime: "7 min read",
+  description: "What to put in a flange isolation (insulating gasket) kit RFQ: flange size, class and facing, Type E, F or D gasket, bolt size and length, retainer, seal, sleeve and washer materials, temperature and pressure, cathodic protection duty, tests and records.",
+  keywords: "flange isolation kit RFQ, flange insulation kit, insulating gasket kit, Type E isolation gasket, Type F isolation gasket, Type D RTJ insulating gasket, G10 isolation gasket, cathodic protection flange isolation, SP0286",
+  image: "/images/blog/heroes/flange-isolation-gasket-kit-rfq-type-e-f-d-sleeves-washers-materials-records.webp",
+  imageAlt: "Diagram showing six parts of a flange isolation kit RFQ: flange data, gasket type, bolting, materials, service and records.",
+  related: ["sheet-gasket-rfq-asme-b16-21-en-1514-1-material-thickness-type-records","rtj-gasket-rfq-ring-number-profile-material-hardness","sacrificial-anode-rfq-iso-15589-dnv-rp-b401-alloy-dimensions-test-records"]
+},
+{
   slug: "surface-safety-valve-rfq-ssv-usv-api-6a-6av1-actuator-sandy-service-records",
   title: "Surface Safety Valve RFQs: SSV, USV or BSDV, API 6A Ratings, Actuator, API 6AV1 Sandy Service Validation and Records",
   short: "Name the device, give the API 6A valve ratings, the actuator supply and closing requirement, any API 6AV1 sandy service class, accessories and records before comparing SSV quotations.",
