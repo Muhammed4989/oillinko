@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "forged-fitting-branch-outlet-rfq-asme-b16-11-mss-sp-97-run-size-class-schedule-records",
+  title: "Forged Fitting and Branch Outlet RFQs: ASME B16.11, MSS SP-97, Run and Branch Size, Class or Schedule, Material and Records",
+  short: "State the standard, end connection, class, run and branch pipe data, material, piping code and records before comparing forged fitting and olet quotations.",
+  tagline: "\"2 inch olet, 3000\" leaves out the pipe it must fit.",
+  category: "piping-flanges-fittings",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-12-22",
+  dateModified: "2026-12-22",
+  dateLabel: "22 December 2026",
+  readTime: "7 min read",
+  description: "What to put in an RFQ for forged socket-weld and threaded fittings to ASME B16.11 and branch outlets (olets) to MSS SP-97: class, run and branch sizes, matching or mixed schedules, material, piping code, marking and certificates.",
+  keywords: "forged fitting RFQ, branch outlet fitting RFQ, olet RFQ, MSS SP-97, ASME B16.11, socket weld fitting class 3000, weldolet run size, sockolet, threadolet, mixed schedule branch outlet, SP97SPLD",
+  image: "/images/blog/heroes/forged-fitting-branch-outlet-rfq-asme-b16-11-mss-sp-97-run-size-class-schedule-records.webp",
+  imageAlt: "Diagram showing six parts of a forged fitting and branch outlet RFQ: type and standard, run pipe, branch, class or schedule, material and code, and records.",
+  related: ["butt-weld-fitting-rfq-asme-b16-9-schedule-wall-thickness-end-prep","npt-bspt-bspp-threaded-fitting-buyers-guide","wps-pqr-welder-qualifications-fabrication-rfq-checklist"]
+},
+{
   slug: "flange-isolation-gasket-kit-rfq-type-e-f-d-sleeves-washers-materials-records",
   title: "Flange Isolation Kit RFQs: Type E, F or D Gasket, Flange and Bolting Data, Sleeve and Washer Materials, Isolation Duty and Records",
   short: "State the flange, gasket type, bolting, every kit material, service conditions, isolation duty and records before comparing flange insulation kit quotations.",
