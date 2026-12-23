@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "instrument-tubing-rfq-astm-a269-od-wall-hardness-compression-fittings-records",
+  title: "Instrument Tubing RFQs: ASTM A269, Outside Diameter, Wall, Hardness, Compression Fittings and Records",
+  short: "State the OD, wall, inch or metric series, grade, construction, hardness limit, fitting system and records before comparing instrument tubing quotations.",
+  tagline: "\"1/2 inch SS316 tube\" leaves wall, hardness and fitting open.",
+  category: "piping-flanges-fittings",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-12-23",
+  dateModified: "2026-12-23",
+  dateLabel: "23 December 2026",
+  readTime: "8 min read",
+  description: "What to put in an RFQ for stainless instrument tubing used with compression fittings: outside diameter, wall thickness, inch or metric series, ASTM A269 edition, seamless or welded, hardness, tolerance, material, marking and certificates.",
+  keywords: "instrument tubing RFQ, stainless steel instrumentation tubing, ASTM A269 tubing, tube OD and wall thickness, tubing hardness HRB, compression tube fitting, twin ferrule fitting tubing, metric and inch tube, 316L seamless tube, 6Mo tubing",
+  image: "/images/blog/heroes/instrument-tubing-rfq-astm-a269-od-wall-hardness-compression-fittings-records.webp",
+  imageAlt: "Diagram showing six parts of an instrument tubing RFQ: outside diameter and series, wall thickness, material and standard, hardness and tolerance, fitting system, and records.",
+  related: ["instrument-valve-manifold-rfq-2-3-5-valve-iec-61518-connections-rating-records","npt-bspt-bspp-threaded-fitting-buyers-guide","heat-number-traceability-mill-certificates"]
+},
+{
   slug: "forged-fitting-branch-outlet-rfq-asme-b16-11-mss-sp-97-run-size-class-schedule-records",
   title: "Forged Fitting and Branch Outlet RFQs: ASME B16.11, MSS SP-97, Run and Branch Size, Class or Schedule, Material and Records",
   short: "State the standard, end connection, class, run and branch pipe data, material, piping code and records before comparing forged fitting and olet quotations.",

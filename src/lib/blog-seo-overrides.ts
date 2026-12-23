@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "instrument-tubing-rfq-astm-a269-od-wall-hardness-compression-fittings-records": {
+    title: "Instrument Tubing RFQ: A269, OD, Wall and Hardness",
+    description: "What to put in an instrument tubing RFQ: OD, wall, inch or metric, ASTM A269, seamless or welded, hardness limit, compression fitting system and records."
+  },
   "forged-fitting-branch-outlet-rfq-asme-b16-11-mss-sp-97-run-size-class-schedule-records": {
     title: "Forged Fitting & Olet RFQ: ASME B16.11, MSS SP-97",
     description: "What to put in a forged fitting or branch outlet (olet) RFQ: B16.11 class, SP-97 run and branch size, mixed schedules, material, piping code, records."
