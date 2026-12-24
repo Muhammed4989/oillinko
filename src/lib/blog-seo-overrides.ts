@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "air-cooled-heat-exchanger-rfq-api-661-ambient-fin-type-header-draft-noise-records": {
+    title: "Air-Cooled Heat Exchanger RFQ: API 661 Checklist",
+    description: "What to put in an air cooler RFQ: design air temperature, API 661 edition, forced or induced draft, fin and header type, winter control, noise and tests."
+  },
   "instrument-tubing-rfq-astm-a269-od-wall-hardness-compression-fittings-records": {
     title: "Instrument Tubing RFQ: A269, OD, Wall and Hardness",
     description: "What to put in an instrument tubing RFQ: OD, wall, inch or metric, ASTM A269, seamless or welded, hardness limit, compression fitting system and records."

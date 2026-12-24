@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "air-cooled-heat-exchanger-rfq-api-661-ambient-fin-type-header-draft-noise-records",
+  title: "Air-Cooled Heat Exchanger RFQs: API 661, Design Air Temperature, Fin Type, Headers, Draft, Noise and Records",
+  short: "State the duty, design air temperature, fin and header type, draft, noise limit and API 661 edition before comparing air cooler quotations.",
+  tagline: "Two bids on different summer air are not the same cooler.",
+  category: "pressure-vessels-tanks",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-12-24",
+  dateModified: "2026-12-24",
+  dateLabel: "24 December 2026",
+  readTime: "8 min read",
+  description: "What to put in an RFQ for a process air cooler: duty cases, design inlet air temperature, API 661 edition and supplement, forced or induced draft, fin type, plug or cover plate header, winter control, noise limit, shop tests and records.",
+  keywords: "air cooled heat exchanger RFQ, air cooler API 661, fin fan cooler specification, ISO 13706, forced draft vs induced draft air cooler, extruded fin tube, embedded fin tube, plug header, cover plate header, air cooler noise, IOGP S-710",
+  image: "/images/blog/heroes/air-cooled-heat-exchanger-rfq-api-661-ambient-fin-type-header-draft-noise-records.webp",
+  imageAlt: "Diagram showing six parts of an air-cooled heat exchanger RFQ: duty and ambient air, tube bundle and fins, header type, fans and draft, site and noise, and records.",
+  related: ["shell-tube-heat-exchanger-rfq-thermal-mechanical-code-basis","replacement-heat-exchanger-tube-bundles-rfq","replacement-electric-motors-nameplate-interface-rfq-guide"]
+},
+{
   slug: "instrument-tubing-rfq-astm-a269-od-wall-hardness-compression-fittings-records",
   title: "Instrument Tubing RFQs: ASTM A269, Outside Diameter, Wall, Hardness, Compression Fittings and Records",
   short: "State the OD, wall, inch or metric series, grade, construction, hardness limit, fitting system and records before comparing instrument tubing quotations.",
