@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "diaphragm-valve-rfq-en-13397-mss-sp-88-weir-straight-through-lining-diaphragm-records",
+  title: "Diaphragm Valve RFQs: EN 13397 or MSS SP-88, Weir or Straight-Through Body, Lining, Diaphragm, Pressure Limits and Records",
+  short: "State the fluid, body type, lining, diaphragm, true working pressure, face-to-face length, operator and records before comparing diaphragm valve quotations.",
+  tagline: "A PN 16 flange does not make a PN 16 diaphragm valve.",
+  category: "valves-actuation",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-12-25",
+  dateModified: "2026-12-25",
+  dateLabel: "25 December 2026",
+  readTime: "8 min read",
+  description: "What to put in an RFQ for an industrial diaphragm valve: fluid and solids, EN 13397 or MSS SP-88, weir or straight-through body, lining, diaphragm material and backing, working pressure at temperature, vacuum, face-to-face length, operator, tests and records.",
+  keywords: "diaphragm valve RFQ, weir type diaphragm valve, straight through diaphragm valve, EN 13397, MSS SP-88, rubber lined diaphragm valve, PFA lined diaphragm valve, PTFE diaphragm, EPDM diaphragm, diaphragm valve pressure rating, slurry diaphragm valve",
+  image: "/images/blog/heroes/diaphragm-valve-rfq-en-13397-mss-sp-88-weir-straight-through-lining-diaphragm-records.webp",
+  imageAlt: "Diagram showing six parts of a diaphragm valve RFQ: fluid and duty, body type, body and lining, diaphragm, ends and operator, and tests and records.",
+  related: ["plug-valve-rfq-api-599-lubricated-sleeved-lined-pattern-port-sealant-records","butterfly-valve-rfq-api-609-category-offset-body-style-seat-records","valve-actuator-replacement-rfq-compatibility"]
+},
+{
   slug: "air-cooled-heat-exchanger-rfq-api-661-ambient-fin-type-header-draft-noise-records",
   title: "Air-Cooled Heat Exchanger RFQs: API 661, Design Air Temperature, Fin Type, Headers, Draft, Noise and Records",
   short: "State the duty, design air temperature, fin and header type, draft, noise limit and API 661 edition before comparing air cooler quotations.",

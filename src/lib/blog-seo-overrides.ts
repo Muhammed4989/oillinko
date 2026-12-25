@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "diaphragm-valve-rfq-en-13397-mss-sp-88-weir-straight-through-lining-diaphragm-records": {
+    title: "Diaphragm Valve RFQ: Body, Lining and Pressure",
+    description: "What to put in a diaphragm valve RFQ: weir or straight-through body, lining, diaphragm material, real working pressure, vacuum, face-to-face and test records."
+  },
   "air-cooled-heat-exchanger-rfq-api-661-ambient-fin-type-header-draft-noise-records": {
     title: "Air-Cooled Heat Exchanger RFQ: API 661 Checklist",
     description: "What to put in an air cooler RFQ: design air temperature, API 661 edition, forced or induced draft, fin and header type, winter control, noise and tests."
