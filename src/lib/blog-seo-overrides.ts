@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "gre-grp-pipe-rfq-iso-14692-pressure-temperature-joints-fittings-records": {
+    title: "GRE and GRP Pipe RFQ: ISO 14692 Checklist",
+    description: "What to put in a GRE or GRP pipe RFQ: fluid, pressure at temperature, design life, resin, joint type, fittings, supports, fire options, tests and records."
+  },
   "diaphragm-valve-rfq-en-13397-mss-sp-88-weir-straight-through-lining-diaphragm-records": {
     title: "Diaphragm Valve RFQ: Body, Lining and Pressure",
     description: "What to put in a diaphragm valve RFQ: weir or straight-through body, lining, diaphragm material, real working pressure, vacuum, face-to-face and test records."

@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "gre-grp-pipe-rfq-iso-14692-pressure-temperature-joints-fittings-records",
+  title: "GRE and GRP Pipe RFQs: ISO 14692 or API 15HR, Pressure at Temperature, Joints, Fittings, Supports and Records",
+  short: "State the fluid, pressure with temperature, design life, resin, joint type, fittings, supports and records before comparing GRE or GRP pipe quotations.",
+  tagline: "A pressure rating means little without its temperature and design life.",
+  category: "piping-flanges-fittings",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-12-26",
+  dateModified: "2026-12-26",
+  dateLabel: "26 December 2026",
+  readTime: "9 min read",
+  description: "What to put in an RFQ for glass-reinforced epoxy or plastic pipe: fluid analysis, ISO 14692 or API 15HR, pressure rating at temperature and design life, resin, joint type, fittings and flanges, support spans, fire and conductivity options, tests and records.",
+  keywords: "GRE pipe RFQ, GRP pipe RFQ, ISO 14692, API 15HR, fiberglass line pipe, glass reinforced epoxy pipe, GRE pipe pressure rating, GRE pipe joints, GRP pipe fittings, conductive GRE pipe, produced water piping",
+  image: "/images/blog/heroes/gre-grp-pipe-rfq-iso-14692-pressure-temperature-joints-fittings-records.webp",
+  imageAlt: "Diagram showing six parts of a GRE and GRP pipe RFQ: fluid and duty, standard, rating, joints, fittings and supports, and tests and records.",
+  related: ["api-5l-line-pipe-rfq-grade-psl-dimensions-records","bulk-piping-material-rfq-mto-piping-class-allowances-equivalent-offers","hydrostatic-pressure-test-service-rfq-boundary-medium-gauges-records"]
+},
+{
   slug: "diaphragm-valve-rfq-en-13397-mss-sp-88-weir-straight-through-lining-diaphragm-records",
   title: "Diaphragm Valve RFQs: EN 13397 or MSS SP-88, Weir or Straight-Through Body, Lining, Diaphragm, Pressure Limits and Records",
   short: "State the fluid, body type, lining, diaphragm, true working pressure, face-to-face length, operator and records before comparing diaphragm valve quotations.",
