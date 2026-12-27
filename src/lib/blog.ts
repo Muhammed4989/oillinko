@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "process-pipe-rfq-astm-a106-a53-a333-a312-grade-schedule-wall-testing-records",
+  title: "Process Pipe RFQs: ASTM A106, A53, A333 or A312, Grade, Schedule, Wall, Mill Tests and Records",
+  short: "State the ASTM specification, grade, seamless or welded route, wall in millimetres, tests and certificate before comparing process pipe quotations.",
+  tagline: "Schedule 80 and XS are the same wall on one size and not on the next.",
+  category: "piping-flanges-fittings",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-12-27",
+  dateModified: "2026-12-27",
+  dateLabel: "27 December 2026",
+  readTime: "8 min read",
+  description: "How to specify carbon and stainless process pipe in an RFQ: ASTM A106, A53, A333 or A312, grade, seamless or welded route, schedule and wall in millimetres, low-temperature needs, mill tests, multi-certified offers, mill or stock supply and records.",
+  keywords: "ASTM A106 pipe RFQ, A106 vs A53, ASTM A333 Grade 6 pipe, ASTM A312 stainless pipe, process pipe RFQ, seamless carbon steel pipe, pipe schedule 80 vs XS, multi-certified pipe",
+  image: "/images/blog/heroes/process-pipe-rfq-astm-a106-a53-a333-a312-grade-schedule-wall-testing-records.webp",
+  imageAlt: "Diagram showing six parts of a process pipe RFQ: specification, grade and route, size and wall, length and ends, tests, and records.",
+  related: ["api-5l-line-pipe-rfq-grade-psl-dimensions-records","butt-weld-fitting-rfq-asme-b16-9-schedule-wall-thickness-end-prep","heat-number-traceability-mill-certificates"]
+},
+{
   slug: "gre-grp-pipe-rfq-iso-14692-pressure-temperature-joints-fittings-records",
   title: "GRE and GRP Pipe RFQs: ISO 14692 or API 15HR, Pressure at Temperature, Joints, Fittings, Supports and Records",
   short: "State the fluid, pressure with temperature, design life, resin, joint type, fittings, supports and records before comparing GRE or GRP pipe quotations.",

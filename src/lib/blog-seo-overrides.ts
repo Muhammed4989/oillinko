@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "process-pipe-rfq-astm-a106-a53-a333-a312-grade-schedule-wall-testing-records": {
+    title: "Process Pipe RFQ: ASTM A106, A53, A333, A312",
+    description: "What to put in a process pipe RFQ: ASTM A106, A53, A333 or A312, grade, seamless or welded, wall in mm, mill tests, low-temperature needs and records."
+  },
   "gre-grp-pipe-rfq-iso-14692-pressure-temperature-joints-fittings-records": {
     title: "GRE and GRP Pipe RFQ: ISO 14692 Checklist",
     description: "What to put in a GRE or GRP pipe RFQ: fluid, pressure at temperature, design life, resin, joint type, fittings, supports, fire options, tests and records."
