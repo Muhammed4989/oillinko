@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "process-package-skid-rfq-upstream-downstream-battery-limits-guarantee-fat-records": {
+    title: "Oil and Gas Process Packages: Skid RFQ Guide",
+    description: "How to write an RFQ for upstream and downstream oil and gas process packages: feed cases, guarantees, battery limits, codes, FAT and records."
+  },
   "process-pipe-rfq-astm-a106-a53-a333-a312-grade-schedule-wall-testing-records": {
     title: "Process Pipe RFQ: ASTM A106, A53, A333, A312",
     description: "What to put in a process pipe RFQ: ASTM A106, A53, A333 or A312, grade, seamless or welded, wall in mm, mill tests, low-temperature needs and records."

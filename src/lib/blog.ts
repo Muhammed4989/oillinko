@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "process-package-skid-rfq-upstream-downstream-battery-limits-guarantee-fat-records",
+  title: "Upstream and Downstream Oil and Gas Process Packages: Skid RFQ, Battery Limits, Guarantee and FAT",
+  short: "Define feed cases, outlet guarantee, battery limits, codes, workshop tests and documents before comparing process package quotations.",
+  tagline: "The cheapest skid is often the one that leaves the most work outside its battery limits.",
+  category: "supplier-selection-rfq",
+  mainCategory: "oil-and-gas-procurement",
+  date: "2026-12-28",
+  dateModified: "2026-12-28",
+  dateLabel: "28 December 2026",
+  readTime: "8 min read",
+  description: "What to put in an RFQ for upstream and downstream oil and gas process packages: feed cases, measurable outlet guarantee, battery limits, utilities, piping and pressure codes, EU machinery rules from January 2027, factory acceptance tests, transport and bid comparison.",
+  keywords: "upstream oil and gas process packages, downstream oil and gas process packages, process skid RFQ, skid-mounted package battery limits, process package performance guarantee, packaged equipment FAT, gas treatment skid enquiry",
+  image: "/images/blog/heroes/process-package-skid-rfq-upstream-downstream-battery-limits-guarantee-fat-records.webp",
+  imageAlt: "Diagram showing six parts of a process package RFQ: feed cases, outlet guarantee, battery limits, codes and region, tests, and records.",
+  related: ["oil-gas-separator-rfq-api-12j-process-data-internals-vessel-records","equipment-rfq-revision-control-bid-clarifications","inspection-test-plans-hold-vs-witness-points"]
+},
+{
   slug: "process-pipe-rfq-astm-a106-a53-a333-a312-grade-schedule-wall-testing-records",
   title: "Process Pipe RFQs: ASTM A106, A53, A333 or A312, Grade, Schedule, Wall, Mill Tests and Records",
   short: "State the ASTM specification, grade, seamless or welded route, wall in millimetres, tests and certificate before comparing process pipe quotations.",
