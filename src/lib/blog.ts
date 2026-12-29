@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "nitrogen-helium-leak-testing-service-rfq-scope-acceptance-rate-gas-supply-records",
+  title: "Nitrogen and Helium Leak Testing Service RFQs: Test Type, Acceptable Leak Rate, Gas Supply and Records",
+  short: "Name the leak test type, joints, pressure basis, acceptable leak rate, gas supply and handover records before comparing service offers.",
+  tagline: "\"No leaks\" is not a limit. A leak rate, a unit and a joint list are.",
+  category: "inspection-testing",
+  mainCategory: "inspection-material-quality",
+  date: "2026-12-29",
+  dateModified: "2026-12-29",
+  dateLabel: "29 December 2026",
+  readTime: "8 min read",
+  description: "How to write an RFQ for nitrogen leak testing and nitrogen-helium leak testing services: gross, reinstatement and sensitive tests, test boundary, acceptable leak rate, nitrogen volume, asphyxiation and stored energy, retests, records and quotation comparison.",
+  keywords: "nitrogen leak testing services, nitrogen leak testing company, helium leak testing RFQ, nitrogen helium leak test, reinstatement leak test, acceptable leak rate per flange, sensitive leak test",
+  image: "/images/blog/heroes/nitrogen-helium-leak-testing-service-rfq-scope-acceptance-rate-gas-supply-records.webp",
+  imageAlt: "Diagram showing six parts of a nitrogen and helium leak test RFQ: boundary, test type, pressure, leak rate, gas supply, and records.",
+  related: ["hydrostatic-pressure-test-service-rfq-boundary-medium-gauges-records","controlled-bolting-services-rfq-handover-guide","pipeline-precommissioning-service-rfq-scope-handover"]
+},
+{
   slug: "process-package-skid-rfq-upstream-downstream-battery-limits-guarantee-fat-records",
   title: "Upstream and Downstream Oil and Gas Process Packages: Skid RFQ, Battery Limits, Guarantee and FAT",
   short: "Define feed cases, outlet guarantee, battery limits, codes, workshop tests and documents before comparing process package quotations.",

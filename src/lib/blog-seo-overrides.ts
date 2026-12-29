@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "nitrogen-helium-leak-testing-service-rfq-scope-acceptance-rate-gas-supply-records": {
+    title: "Nitrogen and Helium Leak Testing: RFQ Guide",
+    description: "What to put in an RFQ for nitrogen and helium leak testing services: test type, pressure, acceptable leak rate, gas supply, safety and records."
+  },
   "process-package-skid-rfq-upstream-downstream-battery-limits-guarantee-fat-records": {
     title: "Oil and Gas Process Packages: Skid RFQ Guide",
     description: "How to write an RFQ for upstream and downstream oil and gas process packages: feed cases, guarantees, battery limits, codes, FAT and records."
