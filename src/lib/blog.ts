@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "verify-api-monogram-license-composite-list-status-scope-marking-supplier-records",
+  title: "How to Verify an API Monogram License: Composite List Status, Site, Product Scope, Marking and Records",
+  short: "Check the license number, status, factory site, product scope and marking against API records before relying on a supplier certificate.",
+  tagline: "A license belongs to one site and one product scope. Check both.",
+  category: "supplier-selection-rfq",
+  mainCategory: "oil-and-gas-procurement",
+  date: "2026-12-30",
+  dateModified: "2026-12-30",
+  dateLabel: "30 December 2026",
+  readTime: "8 min read",
+  description: "How buyers verify an API Monogram license for oilfield equipment: Monogram, API Q1 and ISO 9001 compared, Composite List status meanings, site and product scope, marking and date of manufacture, warning signs, RFQ wording and supplier qualification records.",
+  keywords: "verify API Monogram license, API Composite List, API Monogram vs API Q1, oilfield equipment supplier certification, API license status, API Monogram marking, supplier qualification file",
+  image: "/images/blog/heroes/verify-api-monogram-license-composite-list-status-scope-marking-supplier-records.webp",
+  imageAlt: "Diagram showing six checks for an API Monogram license: number, status, site, product scope, marking, and saved evidence.",
+  related: ["iso-9001-certificate-verification-equipment-rfq","api-6a-psl-pr-levels-wellhead-equipment-buyers-guide","how-to-evaluate-and-vet-an-equipment-trading-company"]
+},
+{
   slug: "nitrogen-helium-leak-testing-service-rfq-scope-acceptance-rate-gas-supply-records",
   title: "Nitrogen and Helium Leak Testing Service RFQs: Test Type, Acceptable Leak Rate, Gas Supply and Records",
   short: "Name the leak test type, joints, pressure basis, acceptable leak rate, gas supply and handover records before comparing service offers.",

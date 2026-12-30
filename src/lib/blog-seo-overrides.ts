@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "verify-api-monogram-license-composite-list-status-scope-marking-supplier-records": {
+    title: "How to Verify an API Monogram License",
+    description: "How to verify an API Monogram license: Composite List status, factory site, product scope, marking, warning signs and supplier file records."
+  },
   "nitrogen-helium-leak-testing-service-rfq-scope-acceptance-rate-gas-supply-records": {
     title: "Nitrogen and Helium Leak Testing: RFQ Guide",
     description: "What to put in an RFQ for nitrogen and helium leak testing services: test type, pressure, acceptable leak rate, gas supply, safety and records."
