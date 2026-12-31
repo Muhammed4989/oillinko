@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "sand-control-screen-rfq-api-19ss-iso-17824-gravel-pack-particle-size-retention-test-records": {
+    title: "Sand Control Screen and Gravel Pack RFQ Guide",
+    description: "What to put in a sand control screen RFQ: sand particle size data, screen type, slot opening, API 19SS grades, retention tests and records."
+  },
   "verify-api-monogram-license-composite-list-status-scope-marking-supplier-records": {
     title: "How to Verify an API Monogram License",
     description: "How to verify an API Monogram license: Composite List status, factory site, product scope, marking, warning signs and supplier file records."

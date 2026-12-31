@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "sand-control-screen-rfq-api-19ss-iso-17824-gravel-pack-particle-size-retention-test-records",
+  title: "Sand Control Screen RFQs: API 19SS, Particle Size Data, Slot Opening, Gravel Pack and Test Records",
+  short: "Send sand size data and name the screen type, opening, base pipe, API 19SS grades and retention evidence before comparing screen offers.",
+  tagline: "A compliant screen can still have the wrong opening for your sand.",
+  category: "wellhead-production-equipment",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2026-12-31",
+  dateModified: "2026-12-31",
+  dateLabel: "31 December 2026",
+  readTime: "8 min read",
+  description: "How to write an RFQ for sand control screens and gravel pack tools: wire-wrap, mesh and pre-pack types, what API 19SS and ISO 17824 leave out, particle size data, slot opening, retention tests, gravel sizing, base pipe, artificial lift and records.",
+  keywords: "sand control screen RFQ, sand control tools, API 19SS, ISO 17824, wire-wrap screen, premium mesh screen, gravel pack, sand retention test, sand control for artificial lift",
+  image: "/images/blog/heroes/sand-control-screen-rfq-api-19ss-iso-17824-gravel-pack-particle-size-retention-test-records.webp",
+  imageAlt: "Diagram showing six parts of a sand control screen RFQ: sand data, screen type, opening, base pipe, grades, and records.",
+  related: ["api-5ct-casing-tubing-rfq-grade-psl-connection-length-records","well-intervention-services-rfq-wireline-slickline-coiled-tubing-scope","production-choke-rfq-api-6a-positive-adjustable-orifice-trim-ratings-records"]
+},
+{
   slug: "verify-api-monogram-license-composite-list-status-scope-marking-supplier-records",
   title: "How to Verify an API Monogram License: Composite List Status, Site, Product Scope, Marking and Records",
   short: "Check the license number, status, factory site, product scope and marking against API records before relying on a supplier certificate.",
