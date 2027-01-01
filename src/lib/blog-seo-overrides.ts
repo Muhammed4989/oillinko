@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "meter-prover-rfq-small-volume-pipe-prover-master-meter-accessories-calibration-records": {
+    title: "Meter Prover and Accessories RFQ Guide",
+    description: "What to put in a meter prover RFQ: prover type, meter and liquid data, sizing, repeatability, accessories and calibration certificate content."
+  },
   "sand-control-screen-rfq-api-19ss-iso-17824-gravel-pack-particle-size-retention-test-records": {
     title: "Sand Control Screen and Gravel Pack RFQ Guide",
     description: "What to put in a sand control screen RFQ: sand particle size data, screen type, slot opening, API 19SS grades, retention tests and records."

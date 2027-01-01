@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "meter-prover-rfq-small-volume-pipe-prover-master-meter-accessories-calibration-records",
+  title: "Meter Prover RFQs: Small Volume, Pipe and Master Meter Types, Accessories and Calibration Records",
+  short: "List the meters, liquids, prover type, sizing basis, accessories and certificate content before comparing prover offers.",
+  tagline: "A prover that handles the flow may still be too small for the meter.",
+  category: "pressure-vessels-tanks",
+  mainCategory: "oil-and-gas-equipment",
+  date: "2027-01-01",
+  dateModified: "2027-01-01",
+  dateLabel: "1 January 2027",
+  readTime: "8 min read",
+  description: "How to write an RFQ for liquid meter provers and accessories: small volume, pipe and master meter types, meter and liquid data, sizing and pulse count, repeatability, spare parts, calibration certificates, recalibration and factory tests.",
+  keywords: "meter prover RFQ, meter prover accessories, small volume prover, compact prover, pipe prover, master meter, API MPMS Chapter 4, water draw calibration, meter factor",
+  image: "/images/blog/heroes/meter-prover-rfq-small-volume-pipe-prover-master-meter-accessories-calibration-records.webp",
+  imageAlt: "Diagram showing six parts of a meter prover RFQ: meters, liquid, prover type, sizing, accessories, and certificate.",
+  related: ["coriolis-flowmeter-replacement-rfq-process-signal-interfaces","orifice-plate-meter-run-rfq-iso-5167-aga-3-process-data-records","loading-arm-rfq-marine-truck-rail-envelope-coupler-emergency-release-records"]
+},
+{
   slug: "sand-control-screen-rfq-api-19ss-iso-17824-gravel-pack-particle-size-retention-test-records",
   title: "Sand Control Screen RFQs: API 19SS, Particle Size Data, Slot Opening, Gravel Pack and Test Records",
   short: "Send sand size data and name the screen type, opening, base pipe, API 19SS grades and retention evidence before comparing screen offers.",
