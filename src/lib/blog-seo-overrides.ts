@@ -4,6 +4,10 @@
 export type SeoOverride = { title: string; description: string };
 
 export const blogSeoOverrides: Record<string, SeoOverride> = {
+  "storage-tank-inspection-service-rfq-api-653-external-internal-floor-scan-settlement-records": {
+    title: "Storage Tank Inspection RFQ Guide: API 653",
+    description: "What to put in a tank inspection RFQ: API 653 external or internal scope, floor scanning limits, settlement, tank preparation and report content."
+  },
   "meter-prover-rfq-small-volume-pipe-prover-master-meter-accessories-calibration-records": {
     title: "Meter Prover and Accessories RFQ Guide",
     description: "What to put in a meter prover RFQ: prover type, meter and liquid data, sizing, repeatability, accessories and calibration certificate content."

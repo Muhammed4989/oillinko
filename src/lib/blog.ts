@@ -21,6 +21,23 @@ export type BlogPost = {
 
 export const blogPosts: BlogPost[] = [
 {
+  slug: "storage-tank-inspection-service-rfq-api-653-external-internal-floor-scan-settlement-records",
+  title: "Storage Tank Inspection Service RFQs: API 653 External and Internal Scope, Floor Scanning and Records",
+  short: "State the inspection type, tank data, floor scan limits, settlement scope, tank preparation and report content before comparing offers.",
+  tagline: "A full floor scan still leaves parts of the floor unscanned.",
+  category: "inspection-testing",
+  mainCategory: "inspection-material-quality",
+  date: "2027-01-02",
+  dateModified: "2027-01-02",
+  dateLabel: "2 January 2027",
+  readTime: "8 min read",
+  description: "How to write an RFQ for aboveground storage tank inspection services: API 653 external and internal inspection, tank data, MFL floor scanning limits, shell thickness, settlement, inspection intervals, tank preparation, inspector certification and reports.",
+  keywords: "storage tank inspection RFQ, API 653 inspection services, tank floor scanning, MFL tank floor inspection, shutdown tank services, internal tank inspection, tank settlement survey, tank inspection report",
+  image: "/images/blog/heroes/storage-tank-inspection-service-rfq-api-653-external-internal-floor-scan-settlement-records.webp",
+  imageAlt: "Diagram showing six parts of a storage tank inspection RFQ: tank data, inspection type, methods, tank preparation, inspector, and report.",
+  related: ["tank-cleaning-service-rfq-scope-waste-handover","ultrasonic-thickness-measurement-reports-rfq-guide","api-650-storage-tank-rfq-data-sheet-design-basis-foundation-records"]
+},
+{
   slug: "meter-prover-rfq-small-volume-pipe-prover-master-meter-accessories-calibration-records",
   title: "Meter Prover RFQs: Small Volume, Pipe and Master Meter Types, Accessories and Calibration Records",
   short: "List the meters, liquids, prover type, sizing basis, accessories and certificate content before comparing prover offers.",
